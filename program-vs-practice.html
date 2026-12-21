@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>תוכנית מול מעשה: מקור המושגים אצל מורים ותלמידים</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#1d2430;--muted:#5b6575;--t:#2f5d8a;--s:#2e6b3d;--accent2:#7a3b2e;--line:#e3e7ee;--bg:#fbfaf7;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Heebo",system-ui,sans-serif;line-height:1.75;font-size:16.5px}
+  .wrap{max-width:1020px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:2px solid var(--ink);padding-bottom:20px;margin-bottom:26px}
+  .kicker{color:var(--accent2);font-weight:500;font-size:14px}
+  h1{font-family:"Frank Ruhl Libre",serif;font-size:34px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);margin:0}
+  h2{font-family:"Frank Ruhl Libre",serif;font-size:25px;margin:44px 0 10px;padding-top:8px;border-top:1px solid var(--line)}
+  h2 .num{color:var(--accent2);margin-left:8px}
+  h3{font-size:18.5px;margin:22px 0 6px}
+  .thesis{background:var(--card);border:1px solid var(--line);border-right:5px solid var(--accent2);padding:16px 20px;border-radius:8px;font-size:17.5px}
+  .flow{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:16px 0}
+  @media(max-width:720px){.flow{grid-template-columns:1fr}}
+  .lane{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:16px 18px}
+  .lane.t{border-top:5px solid var(--t)} .lane.s{border-top:5px solid var(--s)}
+  .lane h3{margin:0 0 10px}
+  .lane.t h3{color:var(--t)} .lane.s h3{color:var(--s)}
+  .step{background:#f7f7f4;border-radius:8px;padding:8px 12px;margin:6px 0;font-size:15px;text-align:center}
+  .arrow{text-align:center;color:var(--muted);font-size:14px;line-height:1}
+  .root{background:#f3efe9;border:1px dashed #b9a88f;border-radius:10px;padding:12px 16px;text-align:center;margin:10px 0 0;font-weight:500}
+  .tablewrap{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:15px;min-width:820px}
+  th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:right}
+  th{background:#f3efe9}
+  th.t{color:var(--t)} th.s{color:var(--s)}
+  td.p{font-weight:700;width:13%}
+  .q{display:inline-block;font-size:12px;padding:1px 9px;border-radius:20px;font-weight:500;white-space:nowrap;margin:2px 0}
+  .q-exp{background:#eef3f9;color:var(--t)}
+  .q-act{background:#eaf4ec;color:var(--s)}
+  .q-mix{background:#f5efe4;color:#8a5a12}
+  .src{display:block;font-size:13px;color:var(--muted);margin-top:4px}
+  .box{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:12px 0}
+  .box.for{border-right:4px solid #8aa86f}.box.against{border-right:4px solid #c0563f}
+  .box h4{margin:0 0 6px}
+  .note{background:#f5efe4;border-right:4px solid #c8964a;padding:12px 16px;border-radius:6px;font-size:15px}
+  .verdict{background:#eef3f9;border-right:5px solid var(--t);padding:14px 18px;border-radius:8px}
+  ol li,ul li{margin-bottom:6px}
+  .biblio{font-size:14px;direction:ltr;text-align:left}
+  .biblio li{margin-bottom:5px}
+  a{color:var(--t)}
+  footer{margin-top:56px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">סוגיות בחינוך · עבודה מסכמת · מסמך ניתוח</div>
+  <h1>תוכנית מול מעשה</h1>
+  <p class="sub">מאיפה מגיעים המושגים של מורים ושל תלמידים, האם המחקר שואל את שתי הקבוצות את אותה שאלה, ומה היה קורה אם היו שואלים מורים על מה שהם חוו בפועל. המסמך ממשיך את <a href="same-words-different-concepts.html">"אותן מילים, מושגים אחרים"</a>.</p>
+</header>
+
+<div class="thesis"><b>הרעיון:</b> המורים מדברים במונחים של <b>תוכנית</b>. זו מעין אידיאולוגיה מעשית שהם בנו מתוך ניסיון חיים מצטבר: הם החליטו מה חשוב, ומנסים ליישם את זה בכיתה. הם מגדירים את המושגים לפי הפרמטרים שהניסיון שלהם לימד אותם שחשובים. התלמידים, לעומתם, מבססים את התמונה שלהם על <b>מה שקורה בפועל</b>, על המעשים שהם רואים עכשיו. אבל גם התוכנית של המורים נבנתה מאוסף של אירועים שקרו להם ומהלמידה מהם. כך שבסופו של דבר, <b>המקור של שתי הקבוצות הוא אותו מקור: פעולות שקורות בפועל</b>. ההבדל הוא במרחק של כל קבוצה מהאירועים האלה.</div>
+
+<h2><span class="num">1.</span>שני מסלולים מאותו שורש</h2>
+<div class="flow">
+  <div class="lane t">
+    <h3>המסלול של המורה</h3>
+    <div class="step">אירועים: בתור תלמיד, בהכשרה, בכיתות רבות לאורך שנים</div>
+    <div class="arrow">▼ הכללה</div>
+    <div class="step">לקחים: "מה עובד", "מה חשוב"</div>
+    <div class="arrow">▼ הפשטה</div>
+    <div class="step">תוכנית או אידיאולוגיה: האידיאל, הכללים, הגדרות המושגים</div>
+    <div class="arrow">▼ יישום</div>
+    <div class="step">פעולה בכיתה, שנמדדת מול התוכנית</div>
+  </div>
+  <div class="lane s">
+    <h3>המסלול של התלמיד</h3>
+    <div class="step">אירועים: המורה הזה, השבועות האחרונים</div>
+    <div class="arrow">▼ הצטברות</div>
+    <div class="step">תמונה של המורה: "ככה הוא"</div>
+    <div class="arrow">▼ עדכון מתמיד</div>
+    <div class="step">שיפוט: הוגן או לא, מלמד טוב או לא</div>
+    <div class="arrow">▼ פירוש</div>
+    <div class="step">האירוע הבא מתפרש דרך התמונה</div>
+  </div>
+</div>
+<div class="root">השורש המשותף: אינטראקציות בפועל. ההבדל הוא ברמת ההפשטה, בטווח הזמן ובמספר האירועים.</div>
+
+<h3>מה תומך ברעיון</h3>
+<ul>
+  <li><b>המושגים של המורים נשענים על ניסיון שהופשט.</b> הרעיונות של מורים על הוראה טובה נשענים בעיקר על החוויות והזיכרונות שלהם מהלימודים. הם תלויים בהקשר, ולרוב לא מסודרים.<span class="src">BMC Medical Education (2011). שימו לב: המחקר נעשה על מורים ברפואה</span></li>
+  <li><b>התוכנית מושפעת מההקשר.</b> התפיסות החינוכיות של מורים ותיקים מושפעות מבית הספר, מהתלמידים, מהמקצוע ומההתפתחויות בחברה.<span class="src">מחקר הידע המעשי של מורים (Springer)</span></li>
+  <li><b>התוכנית יציבה.</b> האידיאל של מורים לגבי השפעה וקרבה נשאר די יציב לאורך כל הקריירה. כלומר, התוכנית נקבעת מוקדם ולא משתנה הרבה.<span class="src">Wubbels (2017)</span></li>
+  <li><b>התוכנית ומה שקורה בפועל לא תמיד חופפים.</b> ארגיריס ושון הבחינו בין "תאוריות מוצהרות", שבהן אנשים מתארים ומצדיקים את ההתנהגות שלהם, לבין "תאוריות בשימוש", שמכוונות את ההתנהגות בפועל. כולנו מצהירים על רעיונות אידיאליים יותר מהרעיונות שמכוונים אותנו ביום-יום.<span class="src">Argyris & Schön; EPAA</span></li>
+</ul>
+
+<h3>מה מראה שהשורש משותף</h3>
+<ul>
+  <li><b>לשני הצדדים יש ייצוג של היחסים שנבנה מאינטראקציות.</b> יחסי מורה-תלמיד הם ייצוגים מנטליים שנבנים מאינטראקציות שמצטברות לאורך זמן. לכל צד יש ייצוג משלו. הייצוגים חופפים בחלקם, ואין חובה שיהיו זהים.<span class="src">Trauernicht et al. (2025)</span></li>
+  <li><b>היחסים הם משמעות שנבנתה מאינטראקציות.</b> לפי וובלס, יחסים הם המשמעות הכללית שמצטברת מהאינטראקציות לאורך זמן. זה נכון גם לגבי המורה.<span class="src">Wubbels (2017)</span></li>
+  <li><b>הניסיון משנה את התוכנית.</b> מורים מתחילים מייחסים לידע חשיבות גבוהה מאוד. ההשפעה של מורים עולה בשמונה השנים הראשונות, והקרבה יורדת מעט בסוף הקריירה. כלומר, התוכנית מתעדכנת מתוך המעשים, רק לאט.<span class="src">Arnon & Reichel (2007); Wubbels (2017)</span></li>
+</ul>
+
+<h2><span class="num">2.</span>המחקר לא שואל את שתי הקבוצות את אותה שאלה</h2>
+<p>המחקרים שבהם נשאלו מורים עוסקים בעיקר ב<b>ציפיות</b> ובאמונות שלהם: מהו מורה טוב, איך הם רואים את הסמכות שלהם, ומה האידיאל. המחקרים שבהם נשאלו תלמידים עוסקים בעיקר ב<b>דעה שלהם על מורה מסוים</b>. מה שנראה כהבדל בין המורים לתלמידים יכול להיות בחלקו הבדל בין סוגי השאלות.</p>
+<div class="legend" style="margin:10px 0">
+  <span class="q q-exp">שאלה על ציפיות או אמונות</span> &nbsp;
+  <span class="q q-act">שאלה על דבר מסוים שקרה בפועל</span> &nbsp;
+  <span class="q q-mix">מעורב</span>
+</div>
+<div class="tablewrap">
+<table>
+  <tr><th>מחקר</th><th class="t">מה שאלו את המורים</th><th class="s">מה שאלו את התלמידים</th><th>הערה</th></tr>
+  <tr><td class="p">Beishuizen (2001)</td><td><span class="q q-exp">ציפיות</span> חיבור על "המורה הטוב"</td><td><span class="q q-exp">ציפיות</span> אותו חיבור</td><td>זה המחקר היחיד שבו שתי הקבוצות נשאלו בדיוק את אותה שאלה. לכן הפער ביסודי כאן משמעותי במיוחד: הוא לא נובע מסוג השאלה.</td></tr>
+  <tr><td class="p">QTI (וובלס)</td><td><span class="q q-mix">מעורב</span> התפיסה העצמית בכיתה מסוימת, והאידיאל</td><td><span class="q q-act">בפועל</span> המורה הזה, בכיתה הזו</td><td>גם כשהמורים נשאלו על ההתנהגות שלהם בכיתה מסוימת, נמצא פער מובהק. אבל גם זו שאלה כללית ("איך אני בדרך כלל"), ולא שאלה על אירוע מסוים.</td></tr>
+  <tr><td class="p">Raviv & Bar-Tal (2003)</td><td><span class="q q-mix">מעורב</span> איך הם רואים את עצמם, ואיך הם חושבים שהתלמידים רואים אותם</td><td><span class="q q-act">בפועל</span> המורים שלהם</td><td>המורים העריכו יתר על המידה איך התלמידים רואים אותם. כאן נמדדה גם הציפייה של המורים לגבי התלמידים.</td></tr>
+  <tr><td class="p">Harjunen (2009 / 2011)</td><td><span class="q q-exp">ציפיות</span> איך הם רואים את הסמכות הפדגוגית שלהם</td><td><span class="q q-mix">מעורב</span> אילו דרישות הם מציבים כדי להסכים לסמכות</td><td>שני מחקרים נפרדים, עם שאלות שונות.</td></tr>
+  <tr><td class="p">Arnon & Reichel (2007); Jaatinen (2024)</td><td><span class="q q-exp">ציפיות</span> המורה האידיאלי, ואיך הם חושבים על הסמכות שלהם</td><td>לא נשאלו תלמידים</td><td></td></tr>
+  <tr><td class="p">כהן-עזריה (2021)</td><td><span class="q q-act">בפועל</span> החוויות שלהן עם בעיות משמעת</td><td>לא נשאלו תלמידים</td><td>אחד המחקרים המעטים שבהם מורים נשאלו על מה שחוו. גם כאן הן ייחסו את הבעיות לגורמים חיצוניים.</td></tr>
+  <tr><td class="p">Miller et al. (2000)</td><td>(מחקרים קודמים) הסיבות להתנהגות בעייתית</td><td><span class="q q-act">בפועל</span> בדיעבד: הסיבות לבעיות התנהגות בבית הספר היסודי שלמדו בו</td><td>התלמידים ייחסו את הבעיות למורים לא הוגנים, והמורים ייחסו אותן לבית.</td></tr>
+  <tr><td class="p">אירועים קריטיים (UAB)</td><td><span class="q q-act">בפועל</span> אירועים קריטיים בכיתה, דיווח כל שבוע</td><td><span class="q q-act">בפועל</span> אותו דבר, באותה כיתה ובאותם שבועות</td><td><b>זה המבחן הישיר להשערה.</b> שתי הקבוצות נשאלו על מה שקרה בפועל, באותו מקום ובאותו זמן. ראו בסעיף 4.</td></tr>
+</table>
+</div>
+
+<h2><span class="num">3.</span>כל פרמטר לפי המקור שלו אצל כל קבוצה</h2>
+<div class="tablewrap">
+<table>
+  <tr><th>פרמטר</th><th class="t">המקור אצל המורים: תוכנית מתוך ניסיון</th><th class="s">המקור אצל התלמידים: מעשים בפועל</th><th>סוג השאלה במחקר</th></tr>
+  <tr><td class="p">כבוד</td><td>כבוד לתפקיד. המורים מכבדים תלמידים שמתנהגים כמו "תלמיד טוב". האמונות שלהם לגבי כבוד נשענות על מושגים של סמכות.<span class="src">Audley (2020)</span></td><td>הרגעים שבהם המורה התייחס אליהם "כיותר מתלמיד".<span class="src">Smith College (2020)</span></td><td><span class="q q-exp">מורים: אמונות</span><br><span class="q q-act">תלמידים: חוויות</span></td></tr>
+  <tr><td class="p">סדר ומשמעת</td><td>כלל מהתוכנית: הסדר הוא תנאי להוראה. כשהוא מופר, המורים מסבירים את זה בגורמים חיצוניים, כמו הבית והמתירנות.<span class="src">כהן-עזריה (2021); Miller et al. (2000)</span></td><td>אירועים מסוימים: מורה שצעק או התנכל לתלמיד, ואירוע כופה שהוריד את הקרבה לכשבוע.<span class="src">Miller et al. (2000); Mainhard et al. (2011)</span></td><td><span class="q q-act">שני הצדדים: בפועל</span>, ובכל זאת יש פער</td></tr>
+  <tr><td class="p">קשר ויחסים</td><td>עיקרון: מורה טוב יוצר קשר אישי. הקשר מחובר לסמכות ולריחוק המקצועי, ומכוון לכיתה כולה.<span class="src">Beishuizen (2001); Harjunen; Trauernicht (2025)</span></td><td>מה שהמורה הזה עשה איתם, בהשוואה למורים אחרים שלהם.<span class="src">Beishuizen (2001)</span></td><td><span class="q q-exp">שני הצדדים: ציפיות</span></td></tr>
+  <tr><td class="p">השפעה והובלה</td><td>אחריות מקצועית ללמידה, ורצף בין אחריות המורה לאחריות התלמיד. ההשפעה עולה עם הניסיון.<span class="src">נוטוב; Wubbels (2017)</span></td><td>כמה כיוון הם קיבלו בפועל. ההערכה משתנה לפי הרקע התרבותי.<span class="src">Wubbels (2017)</span></td><td><span class="q q-mix">מורים: מעורב</span><br><span class="q q-act">תלמידים: בפועל</span></td></tr>
+  <tr><td class="p">ידע ומומחיות</td><td>"אני יודע": סמכות אפיסטמית שנבנתה בהכשרה ובשנים של הוראה.<span class="src">Raviv & Bar-Tal (2003)</span></td><td>"הוא הצליח ללמד אותי": ההסבר בשיעור, והעניין שלהם במקצוע.<span class="src">Raviv & Bar-Tal (2003); Beishuizen (2001)</span></td><td><span class="q q-mix">מורים: מעורב</span><br><span class="q q-act">תלמידים: בפועל</span></td></tr>
+  <tr><td class="p">המורה האידיאלי</td><td>האידיאל עצמו, שהוא החלק המוצהר של התוכנית. הוא יציב לאורך הקריירה.<span class="src">Wubbels (2017)</span></td><td>תמונה הפוכה מהחוויות הרעות שלהם: המורה הטוב הוא מה שהם רוצים לקבל.</td><td><span class="q q-exp">שני הצדדים: ציפיות</span>, ויש הסכמה</td></tr>
+  <tr><td class="p">הוגנות</td><td>אחד מערכי התוכנית: "אני הוגן".</td><td>השוואה בין מה שקרה להם לבין מה שקרה לאחרים.<span class="src">Miller et al. (2000); Räsänen</span></td><td><span class="q q-act">תלמידים: בפועל</span></td></tr>
+  <tr><td class="p">מקור הסמכות</td><td>התפקיד, הערך העצמי והמומחיות.<span class="src">Harjunen; Jaatinen (2024)</span></td><td>הסכמה שניתנת בתנאים. היא מתחדשת כל הזמן לפי ההתנהגות של המורה.<span class="src">Harjunen (2011)</span></td><td><span class="q q-exp">מורים: ציפיות</span><br><span class="q q-mix">תלמידים: מעורב</span></td></tr>
+</table>
+</div>
+<p class="note"><b>שתי תצפיות מהטבלה:</b> (1) בפרמטר שבו שני הצדדים נשאלו על ציפיות, "המורה האידיאלי", נמצאה הסכמה. (2) בפרמטר שבו שני הצדדים נשאלו על אירועים בפועל, סדר ומשמעת, עדיין נמצא פער, בעיקר בשאלה מה גרם לבעיה. כלומר, סוג השאלה מסביר חלק מהפער, אבל לא את כולו.</p>
+
+<h2><span class="num">4.</span>ההשערה: האם מורים שיישאלו על הניסיון שלהם בפועל יגיעו לתוצאות דומות לתלמידים?</h2>
+<p>ההשערה: אם ישאלו מורים על מה שהם <b>חוו בפועל</b>, באירועים מסוימים, ולא על הציפיות או על התוכנית שלהם, התשובות שלהם יהיו קרובות יותר לתשובות של התלמידים. הסיבה היא שהניסיון של שתי הקבוצות משותף: החוויות של המורים קורות עם התלמידים.</p>
+
+<div class="box for">
+  <h4>מה תומך בהשערה</h4>
+  <ul>
+    <li>האירועים באמת משותפים, והייצוגים של שני הצדדים חופפים בחלקם.<span class="src">Trauernicht et al. (2025)</span></li>
+    <li>יש פער בין התאוריה המוצהרת לבין התאוריה בשימוש. כלומר, שאלה על מה שקרה בפועל יכולה לחשוף אצל המורה תמונה אחרת מזו שהוא מצהיר עליה.<span class="src">Argyris & Schön</span></li>
+    <li>בשאלה על "המורה הטוב", הפער בתיכון קטן. התלמידים הבוגרים מתקרבים לתפיסה של המורים.<span class="src">Beishuizen (2001)</span></li>
+  </ul>
+</div>
+
+<div class="box against">
+  <h4>מה מסבך את ההשערה</h4>
+  <ul>
+    <li><b>המבחן הישיר הראה פער גם כשנשאלו על אירועים בפועל.</b> במחקר של אוניברסיטת UAB, 11 מרצים ו-88 מהסטודנטים שלהם דיווחו כל שבוע, במשך שישה שבועות, על אירועים קריטיים בכיתה. שתי הקבוצות דיווחו על אירועים שונים. המרצים דיווחו על ערעור על הסמכות שלהם ועל חוסר מוטיבציה של הסטודנטים. הסטודנטים דיווחו על בעיות בעבודה משותפת, על חוסר הבנה של מטרות המשימות ועל ויכוחים בין עמיתים.<span class="src">Using shared reports to explore critical incidents (UAB). שימו לב: המחקר נעשה באקדמיה, לא בבית ספר</span></li>
+    <li><b>אותו אירוע מתפרש אחרת.</b> בכיתה ידידותית הערה של המורה נתפסת כהכרחית, ובכיתה עוינת אותה הערה נתפסת כמצב רוח רע. כלומר, הייצוג הקיים מפרש את האירוע החדש.<span class="src">Wubbels (2017)</span></li>
+    <li><b>אותו אירוע תופס מקום אחר אצל כל צד.</b> המורה פוגש כיתות שלמות, והתלמיד פוגש כמה מורים. אירוע שהוא אחד מתוך אלפים בשביל המורה יכול להיות האירוע המרכזי של השבוע בשביל התלמיד.<span class="src">Trauernicht et al. (2025)</span></li>
+    <li><b>גם השאלה של QTI על כיתה מסוימת הראתה פער.</b> אבל שם המורה נשאל איך הוא מתנהג בדרך כלל, ולא נשאל על אירוע מסוים.</li>
+  </ul>
+</div>
+
+<div class="verdict"><b>הערכה:</b> סביר שההשערה תתאמת <b>בחלקה</b>.
+<ul style="margin:8px 0 0">
+  <li><b>בתיאור של מה שקרה</b>, כלומר במעשים עצמם, מורים שיישאלו על אירוע מסוים צפויים להתקרב לתלמידים. שם הניסיון באמת משותף.</li>
+  <li><b>בבחירה של איזה אירוע חשוב</b>, ו<b>בפירוש של מה גרם לו</b>, הפער צפוי להישאר. כל צד שם לב לדברים אחרים: המורה לסמכות ולמוטיבציה, והתלמיד להבנה, ליחסים עם עמיתים ולהוגנות.</li>
+  <li>במילים אחרות: השורש משותף, אבל <b>כל צד עומד במקום אחר מול אותו אירוע</b>. לכן שאלה על הניסיון בפועל צפויה לצמצם את הפער, אבל לא לבטל אותו.</li>
+</ul></div>
+
+<h3>הסבר שכדאי להיזהר בו</h3>
+<p class="note">במסמך הקודם הצעתי את "אסימטריית השחקן-צופה" (Jones & Nisbett, 1971) כהסבר לכך שהמורים מייחסים בעיות לנסיבות, והתלמידים מייחסים אותן למורה. בדקתי את זה, ונראה שכדאי להשתמש בהסבר הזה בזהירות. מטא-אנליזה של Malle (2006) על 173 מחקרים מצאה גודל השפעה ממוצע קרוב לאפס. האסימטריה התקיימה רק בתנאים מסוימים, למשל כשהשחקן והצופה קרובים זה לזה, כשהסבירו אירועים היפותטיים, או כשקודדו הסברים בתשובות פתוחות. לכן בעבודה עדיף להציג את ההבדל כנובע <b>מהמקום של כל צד</b> בכיתה ומהתוכנית מול המעשה, ולא כהטיה פסיכולוגית כללית.</p>
+
+<h2><span class="num">5.</span>הצעה לבדיקה בכיתה: אירועים קריטיים מזווג</h2>
+<p>אפשר לבדוק את ההשערה בכיתה שלך, בעקבות המחקר מ-UAB:</p>
+<ol>
+  <li><b>שלב א, ציפיות:</b> אתה עונה על כמה שאלות כלליות. למשל: "מה זה סדר בכיתה?", "מה זה כבוד?", "מה גורם לבעיות משמעת?".</li>
+  <li><b>שלב ב, אירועים:</b> במשך שבועיים-שלושה, בסוף כמה שיעורים, אתה וכמה תלמידים כותבים כל אחד בנפרד: "מה היה הרגע החשוב בשיעור, מה קרה בו, ולמה לדעתך זה קרה?".</li>
+  <li><b>שלב ג, השוואה בארבע רמות:</b>
+    <ul>
+      <li>האם בחרתם באותו אירוע?</li>
+      <li>האם התיאור של מה שקרה דומה?</li>
+      <li>האם הסיבה שכל צד נתן דומה?</li>
+      <li>האם השיפוט, טוב או רע, דומה?</li>
+    </ul>
+  </li>
+  <li><b>שלב ד:</b> להשוות בין התשובות שלך בשלב א לבין הדיווחים שלך בשלב ב. האם התוכנית שלך תואמת למה שקרה בפועל?</li>
+</ol>
+<p>לפי ההערכה בסעיף 4, צפוי שתהיה הסכמה גבוהה ברמה של התיאור, והסכמה נמוכה יותר בבחירה של האירוע ובסיבה שלו. לפני שמערבים תלמידים צריך לבדוק עם המרצה ועם בית הספר אילו אישורים נדרשים.</p>
+
+<h2>מקורות</h2>
+<ul class="biblio">
+  <li>Using shared reports to explore the nature and resolution of critical incidents in higher education (Universitat Autònoma de Barcelona). — <a href="https://portalrecerca.uab.cat/ca/publications/using-shared-reports-to-explore-the-nature-and-resolution-of-crit/">link</a></li>
+  <li>Argyris, C., & Schön, D. A. (1974). <i>Theory in Practice: Increasing Professional Effectiveness</i>. — via <a href="https://pages.uoregon.edu/mgall/designmemo%233.htm">Gall, design memo</a>; <a href="https://epaa.asu.edu/index.php/epaa/article/download/168/294/457">EPAA</a></li>
+  <li>Malle, B. F. (2006). The actor–observer asymmetry in attribution: A (surprising) meta-analysis. <i>Psychological Bulletin, 132</i>(6), 895–919. — <a href="https://typeset.io/pdf/the-actor-observer-asymmetry-in-attribution-a-surprising-3xmreoi3to.pdf">PDF</a></li>
+  <li>Trauernicht, M., Lazarides, R., Steinberg, O., & Raufelder, D. (2025). A model of reciprocal situated teacher-student relationships. <i>Zeitschrift für Erziehungswissenschaft, 28</i>, 373–395. — <a href="https://link.springer.com/article/10.1007/s11618-025-01303-5">link</a></li>
+  <li>Miller, A., Ferguson, E., & Byrne, I. (2000). Pupils' causal attributions for difficult classroom behaviour. <i>BJEP</i>. — <a href="https://www.tes.com/news/children-accept-blame-behaviour">TES report</a></li>
+  <li>Wubbels, T. (2017). A knowledge base for teachers on teacher-student relationships. Springer. — <a href="https://dspace.library.uu.nl/bitstream/1874/359525/2/978-3-319-54389-5.pdf">PDF</a></li>
+  <li>Beishuizen, J. J., et al. (2001). Students' and teachers' cognitions about good teachers. <i>BJEP, 71</i>(2), 185–201.</li>
+  <li>Raviv, A., Bar-Tal, D., et al. (2003). Teachers' epistemic authority. <i>Social Psychology of Education, 6</i>(1), 17–42.</li>
+  <li>Arnon, S., & Reichel, N. (2007). Who is the ideal teacher? Am I? <i>Teachers and Teaching, 13</i>(5).</li>
+  <li>Teachers' ideas versus experts' descriptions of 'the good teacher' (2011). <i>BMC Medical Education, 11</i>, 42.</li>
+  <li>Audley, S. (2020). <i>Education and Urban Society, 52</i>(6); Student and teacher perspectives on earning respect (Smith College, 2020).</li>
+  <li>Harjunen, E. (2009; 2011); Jaatinen, J. (2024); Räsänen, J.; Mainhard et al. (2011).</li>
+  <li>כהן-עזריה, י. (2021). <i>שנתון שאנן</i>, כו; נוטוב, ל. <i>דפים</i>.</li>
+</ul>
+
+<footer>מסמך ניתוח לעבודה המסכמת בקורס "סוגיות בחינוך". דצמבר 2026. · <a href="same-words-different-concepts.html">אותן מילים, מושגים אחרים</a> · <a href="index.html">חזרה לעמוד הראשי</a></footer>
+</div>
+</body>
+</html>

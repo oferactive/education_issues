@@ -33,6 +33,7 @@
 | [`teacher-perspective-parameters.html`](https://oferactive.github.io/education_issues/teacher-perspective-parameters.html) | הטבלה המקבילה: הפרמטרים שעולים מהמחקרים שבהם נשאלו מורים, והשוואה לתלמידים |
 | [`teachers-vs-students-comparison.html`](https://oferactive.github.io/education_issues/teachers-vs-students-comparison.html) | השוואה: מה מדגישים המורים ומה מדגישים התלמידים, ותובנות לעבודה |
 | [`same-words-different-concepts.html`](https://oferactive.github.io/education_issues/same-words-different-concepts.html) | אותן מילים, מושגים אחרים: מקור ההבדל במושגים של מורים ותלמידים בנושאים שבהם נראה שיש הסכמה |
+| [`program-vs-practice.html`](https://oferactive.github.io/education_issues/program-vs-practice.html) | תוכנית מול מעשה: מקור המושגים אצל מורים ותלמידים, הא-סימטריה בשאלות המחקר, וההשערה על שאלה לגבי הניסיון בפועל |
 | `lamm-ideologies-pairwise-comparison.html` | השוואה בין האידיאולוגיות החינוכיות של צבי לם |
 | `observation-report-template.html` | תבנית לדוח תצפית |
 
