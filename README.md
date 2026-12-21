@@ -31,6 +31,7 @@
 | [`wubbels-knowledge-base-summary.html`](https://oferactive.github.io/education_issues/wubbels-knowledge-base-summary.html) | סיכום הפרק *A Knowledge Base for Teachers on Teacher-Student Relationships* של תיאו וובלס (2017) |
 | [`student-evaluation-parameters.html`](https://oferactive.github.io/education_issues/student-evaluation-parameters.html) | טבלה של הפרמטרים שבהם תלמידים מעריכים מורים, כפי שהשתמשו בהם המחקרים |
 | [`teacher-perspective-parameters.html`](https://oferactive.github.io/education_issues/teacher-perspective-parameters.html) | הטבלה המקבילה: הפרמטרים שעולים מהמחקרים שבהם נשאלו מורים, והשוואה לתלמידים |
+| [`teachers-vs-students-comparison.html`](https://oferactive.github.io/education_issues/teachers-vs-students-comparison.html) | השוואה: מה מדגישים המורים ומה מדגישים התלמידים, ותובנות לעבודה |
 | `lamm-ideologies-pairwise-comparison.html` | השוואה בין האידיאולוגיות החינוכיות של צבי לם |
 | `observation-report-template.html` | תבנית לדוח תצפית |
 

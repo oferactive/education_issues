@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>השוואה: מה מדגישים המורים ומה מדגישים התלמידים</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#1d2430;--muted:#5b6575;--t:#2f5d8a;--s:#2e6b3d;--accent2:#7a3b2e;--line:#e3e7ee;--bg:#fbfaf7;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Heebo",system-ui,sans-serif;line-height:1.7;font-size:16.5px}
+  .wrap{max-width:1080px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:2px solid var(--ink);padding-bottom:20px;margin-bottom:26px}
+  .kicker{color:var(--accent2);font-weight:500;font-size:14px}
+  h1{font-family:"Frank Ruhl Libre",serif;font-size:34px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);margin:0}
+  h2{font-family:"Frank Ruhl Libre",serif;font-size:24px;margin:40px 0 10px;padding-top:8px;border-top:1px solid var(--line)}
+  .thesis{background:var(--card);border:1px solid var(--line);border-right:5px solid var(--accent2);padding:16px 20px;border-radius:8px;font-size:17.5px}
+  .cards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:14px 0}
+  @media(max-width:760px){.cards{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+  .card h3{margin:0 0 6px;font-size:17px}
+  .card.agree{border-top:4px solid #8aa86f}.card.gap{border-top:4px solid #c0563f}.card.focus{border-top:4px solid #c8964a}
+  .card ul{margin:0;padding-right:18px;font-size:15px}
+  .tablewrap{overflow-x:auto}
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:15px;min-width:860px}
+  th,td{border:1px solid var(--line);padding:10px 12px;vertical-align:top;text-align:right}
+  th{background:#f3efe9;font-weight:700}
+  th.t{color:var(--t)} th.s{color:var(--s)}
+  td.topic{font-weight:700;width:14%}
+  td.src{display:block;margin-top:6px;font-size:13px;color:var(--muted)}
+  .src{display:block;margin-top:6px;font-size:13px;color:var(--muted)}
+  .pill{display:inline-block;font-size:12px;padding:1px 9px;border-radius:20px;font-weight:500;white-space:nowrap}
+  .p-agree{background:#eef4e8;color:#4d6b33}.p-gap{background:#f8e9e5;color:#9a3f2c}.p-focus{background:#f5efe4;color:#8a5a12}
+  td.kind{width:11%;text-align:center}
+  .note{background:#f5efe4;border-right:4px solid #c8964a;padding:12px 16px;border-radius:6px;font-size:15px}
+  ol li,ul li{margin-bottom:6px}
+  .biblio{font-size:14px;direction:ltr;text-align:left}
+  .biblio.he{direction:rtl;text-align:right}
+  a{color:var(--t)}
+  footer{margin-top:56px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">סוגיות בחינוך · עבודה מסכמת · מסמך השוואה</div>
+  <h1>מה מדגישים המורים ומה מדגישים התלמידים</h1>
+  <p class="sub">השוואה בין שתי נקודות המבט על היחסים, הסמכות וה"מורה הטוב". המסמך מסכם את שתי טבלאות הפרמטרים: <a href="teacher-perspective-parameters.html">של המורים</a> ו<a href="student-evaluation-parameters.html">של התלמידים</a>.</p>
+</header>
+
+<div class="thesis"><b>בשורה אחת:</b> מורים ותלמידים מסכימים כמעט לגמרי על המורה האידיאלי. הם חלוקים על השאלה איפה המורה עומד בפועל, ועל מה שפוגע בסמכות שלו. המורים מחפשים את הסיבות מחוץ לכיתה, והתלמידים מגיבים למה שקורה בתוכה.</div>
+
+<h2>תמונה כללית</h2>
+<div class="cards">
+  <div class="card agree"><h3>הסכמה</h3><ul>
+    <li>המורה האידיאלי משלב השפעה גבוהה וקרבה גבוהה.</li>
+    <li>יש צורך בסדר ובמשמעת בכיתה.</li>
+    <li>בתיכון, היחסים חשובים לשני הצדדים.</li>
+  </ul></div>
+  <div class="card gap"><h3>פער</h3><ul>
+    <li>המורים מעריכים את עצמם כסמכות ידע גבוהה יותר ממה שהתלמידים רואים אותם.</li>
+    <li>התפיסה העצמית של המורים שונה מהתפיסה של התלמידים, באופן מובהק.</li>
+    <li>ביסודי, המורים והתלמידים חלוקים על מה הופך מורה ל"טוב".</li>
+  </ul></div>
+  <div class="card focus"><h3>הדגש שונה</h3><ul>
+    <li>מה פוגע בסמכות: גורמים חיצוניים, לעומת ההתנהגות של המורה.</li>
+    <li>מקור הסמכות: התפקיד והעצמי, לעומת הסכמה שניתנת בתנאים.</li>
+    <li>מאיפה המודל נבנה: מהניסיון האישי, לעומת מהאינטראקציות בכיתה.</li>
+  </ul></div>
+</div>
+
+<h2>טבלת ההשוואה</h2>
+<div class="tablewrap">
+<table>
+  <tr><th>נושא</th><th class="t">מה מדגישים המורים</th><th class="s">מה מדגישים התלמידים</th><th>סוג ההבדל</th></tr>
+
+  <tr>
+    <td class="topic">מה הופך מורה ל"טוב"</td>
+    <td>קודם כל יצירת קשר אישי עם התלמידים. סטודנטים להוראה מדגישים גם תכונות אישיות וידע בתחום ובדידקטיקה, ומורים מתחילים מייחסים לידע חשיבות גבוהה מאוד.<span class="src">Beishuizen et al. (2001); Arnon & Reichel (2007)</span></td>
+    <td>ביסודי: מדריך מוכשר שמעביר ידע ומיומנויות. בתיכון: היבטים של היחסים.<span class="src">Beishuizen et al. (2001)</span></td>
+    <td class="kind"><span class="pill p-gap">פער ביסודי</span><br><span class="pill p-agree">הסכמה בתיכון</span></td>
+  </tr>
+
+  <tr>
+    <td class="topic">המורה האידיאלי</td>
+    <td>השפעה גבוהה וקרבה גבוהה. האידיאל הזה נשאר יציב לאורך כל הקריירה.<span class="src">Wubbels (2017); המחקר על המורה האידיאלי בטורקיה (2008)</span></td>
+    <td>אותו תיאור: מורה שמוביל היטב, עוזר ומבין, נותן אחריות וחופש, לא נוקשה מדי ולא חסר ביטחון.<span class="src">Wubbels & Levy (1993); טורקיה (2008)</span></td>
+    <td class="kind"><span class="pill p-agree">הסכמה</span></td>
+  </tr>
+
+  <tr>
+    <td class="topic">המורה בפועל</td>
+    <td>התפיסה העצמית בשאלון QTI. ב-66% מהמקרים היא נמוכה מהאידיאל של המורה עצמו.<span class="src">המחקר האוסטרלי (2020)</span></td>
+    <td>התפיסה של התלמידים שונה באופן מובהק מזו של המורה, בגודל השפעה בינוני עד חזק. התפיסה של התלמידים קשורה לתוצאות הלמידה יותר מהתפיסה של המורה.<span class="src">המחקר האוסטרלי (2020); Wubbels & Brekelmans</span></td>
+    <td class="kind"><span class="pill p-gap">פער</span></td>
+  </tr>
+
+  <tr>
+    <td class="topic">מקור הסמכות</td>
+    <td>סמכות של הזדהות וסמכות של מומחיות. הסמכות מחוברת לשימוש נכון בכוח וליחס אישי, ודורשת ערך עצמי ואמונה בעצמי.<span class="src">Harjunen (2002, 2009); Jaatinen (2024)</span></td>
+    <td>הסמכות ניתנת בתנאים. כשהדרישות של התלמידים מתמלאות, הם מסכימים לסמכות. הם מעריכים מיומנויות פדגוגיות, מומחיות, מיומנויות חברתיות ותכונות אישיות, ורואים בסמכות משהו הוגן ומכובד.<span class="src">Harjunen (2011); מחקרים פיניים</span></td>
+    <td class="kind"><span class="pill p-focus">הדגש שונה</span></td>
+  </tr>
+
+  <tr>
+    <td class="topic">סמכות הידע</td>
+    <td>רואים את עצמם כסמכות אפיסטמית גבוהה, ומעריכים יתר על המידה איך התלמידים רואים אותם. מורות למתמטיקה רואות ב"כוח המומחיות" בסיס לסמכות.<span class="src">Raviv, Bar-Tal et al. (2003); נוטוב</span></td>
+    <td>רואים במורה סמכות אפיסטמית נמוכה יותר. התפיסה תלויה במקצוע, בגיל, במגדר ובעניין במקצוע. עם הגיל היא יורדת, חוץ מבתחום הידע הפורמלי. התלמידים מבחינים בין התחום של המורה לבין תחומים אחרים.<span class="src">Raviv, Bar-Tal et al. (2003); Hornikx</span></td>
+    <td class="kind"><span class="pill p-gap">פער</span></td>
+  </tr>
+
+  <tr>
+    <td class="topic">משמעת וסדר</td>
+    <td>ארבע דרכים להתמודדות: הפגנת סמכות, רכישת אמון, שיחות אישיות והיעזרות באנשי מקצוע.<span class="src">כהן-עזריה (2021)</span></td>
+    <td>מצפים מהמורה למשמעת ולניהול כיתה טוב. כפייה, סרקזם וצעקות מורידים את הקרבה לכשבוע, ולא מגדילים את ההשפעה של המורה.<span class="src">Räsänen; Mainhard et al. (2011)</span></td>
+    <td class="kind"><span class="pill p-agree">הסכמה על הצורך</span><br><span class="pill p-focus">שונה באמצעים</span></td>
+  </tr>
+
+  <tr>
+    <td class="topic">מה פוגע בסמכות</td>
+    <td>גורמים חיצוניים: היעדר נורמות מוסכמות, אווירה מתירנית בבית וברחוב, ידע זמין ברשת, וביקורת מצד שרים, אנשי תקשורת והורים בתקופת הקורונה.<span class="src">כהן-עזריה (2021); בוסקילה וחן-לוי</span></td>
+    <td>ההתנהגות של המורה עצמו: אירועים כופים. גם במרחב הדיגיטלי, התלמידות דיווחו שהוואטסאפ הכיתתי מערער את הסמכות יותר מהכיתה.<span class="src">Mainhard et al. (2011); צ'ייס 2018</span></td>
+    <td class="kind"><span class="pill p-focus">הדגש שונה</span></td>
+  </tr>
+
+  <tr>
+    <td class="topic">מאיפה המודל נבנה</td>
+    <td>מהניסיון האישי כתלמיד, מתוך זיכרונות שתלויים בהקשר. מההקשר המקצועי: בית הספר, התלמידים, המקצוע והחברה.<span class="src">מחקר הידע המעשי של מורים; BMC Medical Education (2011)</span></td>
+    <td>מהאינטראקציות בכיתה, שמצטברות למשמעות כללית לאורך זמן. המודל מתעדכן אחרי אירועים, ומשתנה עם הגיל: מהיכולת של המורה אל היחסים איתו.<span class="src">Wubbels (2017); Beishuizen et al. (2001)</span></td>
+    <td class="kind"><span class="pill p-focus">הדגש שונה</span></td>
+  </tr>
+
+  <tr>
+    <td class="topic">איכות ההוראה</td>
+    <td>מעריכים את איכות ההוראה שלהם בשלושה ממדים בסיסיים.<span class="src">Wisniewski, Röhl & Fauth (2022)</span></td>
+    <td>מעריכים אותם ממדים באופן שונה מהמורים, ב-171 כיתות. החוקרים קראו לזה "בעיית התפיסה".<span class="src">Wisniewski, Röhl & Fauth (2022)</span></td>
+    <td class="kind"><span class="pill p-gap">פער</span></td>
+  </tr>
+
+  <tr>
+    <td class="topic">תרבות</td>
+    <td>המורה פועל לפי הערכים של הקהילה. בחברה הבדואית, למשל, היחסים עדיין מבוססים בעיקר על ציות.<span class="src">אלקשאעלה ואלסאנע (שפ"י)</span></td>
+    <td>אותה התנהגות של המורה משפיעה אחרת על תלמידים מרקע שונה. בהולנד, ההשפעה של המורה הייתה קשורה לציונים באופן חיובי אצל תלמידים סורינאמים, ובאופן שלילי אצל הולנדים ומרוקאים. ההבחנה בין תחומי מומחיות שונה בתרבויות של מרחק כוח גבוה.<span class="src">Wubbels (2017); Hornikx; Hofstede (1986)</span></td>
+    <td class="kind"><span class="pill p-focus">הדגש שונה</span></td>
+  </tr>
+</table>
+</div>
+<p class="note">הטבלה היא סינתזה מתוך המקורות. כל תא מבוסס על המחקרים שמצוינים בו, אבל ההצבה של הממצאים זה מול זה, וההגדרה של סוג ההבדל, הן פרשנות שלי. ברוב המחקרים לא נשאלו אותם מורים ואותם תלמידים, ולכן לא מדובר בהשוואה ישירה.</p>
+
+<h2>תובנות מרכזיות</h2>
+<ol>
+  <li><b>הפער הוא בעיקר בשאלה איפה המורה עומד בפועל, ולא באידיאל.</b> שני הצדדים רוצים מורה סמכותי וחם. הם לא מסכימים על השאלה אם המורה הספציפי הזה באמת כזה.</li>
+  <li><b>המורים מעריכים יתר על המידה את סמכות הידע שלהם.</b> זה הממצא הישיר ביותר על הפער, והוא מגיע ממחקר ישראלי (רביב ובר-טל). הוא רלוונטי במיוחד למקצוע כמו מתמטיקה, שבו הידע נתפס כבסיס לסמכות.</li>
+  <li><b>המורים והתלמידים מסבירים אחרת את הפגיעה בסמכות.</b> המורים מייחסים אותה לגורמים שמחוץ לשליטתם. התלמידים מגיבים להתנהגות שבשליטת המורה. זה פער של ייחוס סיבתי, והוא יכול להיות הטיעון המרכזי בעבודה.</li>
+  <li><b>המודל של התלמיד משתנה עם הגיל, והמודל של המורה יציב.</b> האידיאל של המורים יציב לאורך הקריירה. אצל התלמידים, הדגש עובר מהיכולת של המורה אל היחסים איתו, וסמכות הידע של המורה יורדת. לכן הפער גדול יותר ביסודי.</li>
+  <li><b>התרבות משפיעה על שני הצדדים, אבל בצורה שונה.</b> אצל המורה, התרבות קובעת את הנורמות שהוא מביא לכיתה. אצל התלמיד, היא קובעת איך הוא מפרש את אותה התנהגות של המורה.</li>
+</ol>
+
+<h2>מה זה אומר</h2>
+<h3>לעבודה המסכמת</h3>
+<ul>
+  <li>אפשר לבנות את הדיון סביב שלושה צירים: אידיאל מול מציאות, ייחוס סיבתי, וגיל ותרבות.</li>
+  <li>כדאי להדגיש את ההבחנה המתודולוגית: רוב הכלים שמודדים את התפיסה של התלמידים משתמשים בפרמטרים שהחוקרים הגדירו מראש.</li>
+</ul>
+<h3>לעבודה בכיתה</h3>
+<ul>
+  <li>לא להניח שהתלמידים רואים את המורה כמו שהוא רואה את עצמו. שאלון קצר לכיתה יכול לחשוף את הפער.</li>
+  <li>להעדיף הערות קטנות ומוקדמות, ולשקם את הקשר אחרי הערה. כפייה לא מחזקת את הסמכות.</li>
+  <li>לבנות סמכות דרך מה שהתלמידים מעריכים: הוראה טובה, הוגנות, ושליטה בכיתה בלי כוחנות.</li>
+</ul>
+
+<h2>מקורות</h2>
+<ul class="biblio">
+  <li>Arnon, S., & Reichel, N. (2007). Who is the ideal teacher? Am I? <i>Teachers and Teaching, 13</i>(5), 441–464.</li>
+  <li>Beishuizen, J. J., et al. (2001). Students' and teachers' cognitions about good teachers. <i>British Journal of Educational Psychology, 71</i>(2), 185–201.</li>
+  <li>Harjunen, E. (2002); (2009). How do teachers view their own pedagogical authority? <i>Teachers and Teaching, 15</i>(1); (2011). Students' consent to a teacher's pedagogical authority. <i>Scand. J. Ed. Research, 55</i>(4).</li>
+  <li>Hofstede, G. (1986). Cultural differences in teaching and learning. <i>IJIR, 10</i>(3), 301–320.</li>
+  <li>Hornikx, J. Epistemic authority of teachers and disciplines. <i>Social Psychology of Education</i>.</li>
+  <li>Jaatinen, J. (2024). Different ways teachers reflect on their authority. University of Jyväskylä.</li>
+  <li>Mainhard, T., et al. (2011), cited in Wubbels (2017).</li>
+  <li>Räsänen, J. Teacher authority in the classroom. University of Jyväskylä (thesis).</li>
+  <li>Raviv, A., Bar-Tal, D., et al. (2003). Teachers' epistemic authority: Perceptions of students and teachers. <i>Social Psychology of Education, 6</i>(1), 17–42.</li>
+  <li>Wisniewski, B., Röhl, S., & Fauth, B. (2022). The perception problem.</li>
+  <li>Wubbels, T. (2017). A knowledge base for teachers on teacher-student relationships. Springer; Wubbels & Levy (1993); Wubbels & Brekelmans.</li>
+  <li>Differences in perception between students and teachers (2020). <i>Australian Journal of Teacher Education, 45</i>(11).</li>
+  <li>Teachers' and students' perceptions of the ideal teacher (2008). <i>Education and Science, 33</i>(149).</li>
+  <li>Teachers' ideas versus experts' descriptions of 'the good teacher' (2011). <i>BMC Medical Education, 11</i>, 42.</li>
+</ul>
+<ul class="biblio he">
+  <li>כהן-עזריה, י. (2021). בעיות משמעת בכיתה. <em>שנתון שאנן</em>, כו.</li>
+  <li>בוסקילה, י. וחן-לוי, ת. מעמד המורים בישראל בתקופת הקורונה. <em>דפים</em>.</li>
+  <li>נוטוב, ל. אפיון תפיסות של מורים את יחסי הכוחות בכיתה. <em>דפים</em>.</li>
+  <li>אלקשאעלה, ב. ואלסאנע, ח. יחסי מורה-תלמיד במגזר הבדואי. שפ"י.</li>
+  <li>סמכות המורה בוואטסאפ הכיתתי. כנס צ'ייס 2018, האוניברסיטה הפתוחה.</li>
+</ul>
+<p style="font-size:14px;color:var(--muted)">הקישורים לכל המקורות נמצאים בשתי טבלאות הפרמטרים.</p>
+
+<footer>מסמך השוואה לעבודה המסכמת בקורס "סוגיות בחינוך". דצמבר 2026. · <a href="teacher-perspective-parameters.html">הפרמטרים של המורים</a> · <a href="student-evaluation-parameters.html">הפרמטרים של התלמידים</a> · <a href="index.html">חזרה לעמוד הראשי</a></footer>
+</div>
+</body>
+</html>
