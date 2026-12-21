@@ -37,6 +37,7 @@
 | [`conclusion-and-its-path.html`](https://oferactive.github.io/education_issues/conclusion-and-its-path.html) | המסקנה: תוכנית מניסיון (מורים) מול מעשה בפועל (תלמידים), ואיך הגעתי אליה |
 | [`shared-norms-framework.html`](https://oferactive.github.io/education_issues/shared-norms-framework.html) | ההצעה שנובעת מהמסקנה: נורמות משותפות שנבדקות באופן שוטף מול מה שקורה בפועל |
 | [`what-is-a-school.html`](https://oferactive.github.io/education_issues/what-is-a-school.html) | מהו בית ספר: מטרות, הגדרות של הצלחה, ומדריך לקביעת נורמות (שלוש שכבות ושבעה מבחנים) |
+| [`defining-school-purposes-consensus.html`](https://oferactive.github.io/education_issues/defining-school-purposes-consensus.html) | סקירה: ניסיונות בעולם ובישראל להגדיר את מטרות בית הספר ולהגיע להסכמה רחבה |
 | `lamm-ideologies-pairwise-comparison.html` | השוואה בין האידיאולוגיות החינוכיות של צבי לם |
 | `observation-report-template.html` | תבנית לדוח תצפית |
 
