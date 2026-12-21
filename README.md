@@ -1,0 +1,44 @@
+# סוגיות בחינוך
+
+מאגר לחומרי הקורס **"סוגיות בחינוך"**, במסגרת לימודי תעודת הוראה באוניברסיטת תל אביב.
+
+## מטרת המאגר
+
+המאגר מרכז במקום אחד את העבודה על הקורס: סקירות ספרות, סיכומי מאמרים, תבניות, ובעיקר את החומרים לעבודה המסכמת.
+
+המאגר מסונכרן לפרויקט "סוגיות בחינוך" ב-Claude, ולכן גרסה מעודכנת של כל מסמך שמתווסף כאן זמינה גם בשיחות בתוך הפרויקט.
+
+## נושא העבודה המסכמת
+
+**יחסי הגומלין בין מורה לתלמיד**, ובתוכו שאלת ההעמקה:
+
+> איך מורים תופסים את עצמם ואת המרות שלהם מול התלמידים, לעומת האופן שבו התלמידים רואים את המרות הזו?
+
+ההשערה המרכזית היא שיש פער בין שתי נקודות המבט, ושהוא נובע מהבדלים בציפיות ובתרבות:
+
+- **המורה** נוטה לראות בסמכות שלו משהו שנובע מהתפקיד ומהידע.
+- **התלמידים** מעניקים את הסמכות בתנאים, לפי ציפיות שמעצבים הגיל, הבית, הדור והתרבות שהם באים ממנה.
+- **התלמידים בונים את המודל שלהם למורה אחרת** מהמורים, מתוך החוויה של מי שמלמדים אותו ולא מתוך הניסיון של מי שמלמד.
+
+## תוכן המאגר
+
+| קובץ | תיאור |
+|------|-------|
+| `teacher-student-literature.html` | סקירה של המקורות המרכזיים על יחסי מורה-תלמיד: בסיס פילוסופי (בובר, נודינגס), מחקר אמפירי (Roorda, Cornelius-White, וובלס) ומקורות ישראליים (עומר, נוטוב, TALIS) |
+| `teacher-authority-perceptions.html` | מסמך העמקה על המרות: מסגרת מושגית, נקודת המבט של המורה מול זו של התלמיד, ממצאים על הפער, והסבר שלו דרך ציפיות ותרבות (הופסטדה וההקשר הישראלי) |
+| `wubbels-knowledge-base-summary.html` | סיכום הפרק *A Knowledge Base for Teachers on Teacher-Student Relationships* של תיאו וובלס (2017) |
+| `lamm-ideologies-pairwise-comparison.html` | השוואה בין האידיאולוגיות החינוכיות של צבי לם |
+| `observation-report-template.html` | תבנית לדוח תצפית |
+
+כל המסמכים הם קובצי HTML שאפשר לפתוח ישירות בדפדפן.
+
+## מקורות מרכזיים לעבודה
+
+- Pace, J. L., & Hemmings, A. (2007). Understanding authority in classrooms. *Review of Educational Research, 77*(1), 4–27.
+- Harjunen, E. (2009). How do teachers view their own pedagogical authority? *Teachers and Teaching, 15*(1), 109–129.
+- Harjunen, E. (2011). Students' consent to a teacher's pedagogical authority. *Scandinavian Journal of Educational Research, 55*(4), 403–424.
+- Raviv, A., Bar-Tal, D., Raviv, A., Biran, B., & Sela, Z. (2003). Teachers' epistemic authority: Perceptions of students and teachers. *Social Psychology of Education, 6*(1), 17–42.
+- Beishuizen, J. J., Hof, E., van Putten, C. M., Bouwmeester, S., & Asscher, J. J. (2001). Students' and teachers' cognitions about good teachers. *British Journal of Educational Psychology, 71*(2), 185–201.
+- Hofstede, G. (1986). Cultural differences in teaching and learning. *International Journal of Intercultural Relations, 10*(3), 301–320.
+- Wubbels, T. (2017). A knowledge base for teachers on teacher-student relationships. In L. Florian & N. Pantić (Eds.), *Teacher Education for the Changing Demographics of Schooling* (Vol. 2, pp. 67–81). Springer.
+- עומר, ח. *הסמכות החדשה*.
