@@ -32,6 +32,7 @@
 | [`student-evaluation-parameters.html`](https://oferactive.github.io/education_issues/student-evaluation-parameters.html) | טבלה של הפרמטרים שבהם תלמידים מעריכים מורים, כפי שהשתמשו בהם המחקרים |
 | [`teacher-perspective-parameters.html`](https://oferactive.github.io/education_issues/teacher-perspective-parameters.html) | הטבלה המקבילה: הפרמטרים שעולים מהמחקרים שבהם נשאלו מורים, והשוואה לתלמידים |
 | [`teachers-vs-students-comparison.html`](https://oferactive.github.io/education_issues/teachers-vs-students-comparison.html) | השוואה: מה מדגישים המורים ומה מדגישים התלמידים, ותובנות לעבודה |
+| [`same-words-different-concepts.html`](https://oferactive.github.io/education_issues/same-words-different-concepts.html) | אותן מילים, מושגים אחרים: מקור ההבדל במושגים של מורים ותלמידים בנושאים שבהם נראה שיש הסכמה |
 | `lamm-ideologies-pairwise-comparison.html` | השוואה בין האידיאולוגיות החינוכיות של צבי לם |
 | `observation-report-template.html` | תבנית לדוח תצפית |
 
