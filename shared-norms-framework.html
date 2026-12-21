@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>נורמות משותפות שנבדקות במעשה: מסגרת של ניסיון מתועד</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#1d2430;--muted:#5b6575;--t:#2f5d8a;--s:#2e6b3d;--accent2:#7a3b2e;--line:#e3e7ee;--bg:#fbfaf7;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Heebo",system-ui,sans-serif;line-height:1.75;font-size:16.5px}
+  .wrap{max-width:960px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:2px solid var(--ink);padding-bottom:20px;margin-bottom:26px}
+  .kicker{color:var(--accent2);font-weight:500;font-size:14px}
+  h1{font-family:"Frank Ruhl Libre",serif;font-size:34px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);margin:0}
+  h2{font-family:"Frank Ruhl Libre",serif;font-size:25px;margin:44px 0 10px;padding-top:8px;border-top:1px solid var(--line)}
+  h2 .num{color:var(--accent2);margin-left:8px}
+  h3{font-size:18.5px;margin:20px 0 6px}
+  .thesis{background:var(--card);border:1px solid var(--line);border-right:5px solid var(--accent2);padding:16px 20px;border-radius:8px;font-size:17.5px}
+  .cmp{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:14px 0}
+  @media(max-width:700px){.cmp{grid-template-columns:1fr}}
+  .col{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px}
+  .col.old{border-top:4px solid #b9a88f} .col.new{border-top:4px solid var(--s)}
+  .col h3{margin:0 0 8px}
+  .col ul{margin:0;padding-right:18px}
+  .cycle{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:16px 0;counter-reset:st}
+  @media(max-width:760px){.cycle{grid-template-columns:1fr 1fr}}
+  .st{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:14px;position:relative}
+  .st::before{counter-increment:st;content:counter(st);position:absolute;top:-12px;right:12px;background:var(--accent2);color:#fff;width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px}
+  .st h4{margin:6px 0 6px;color:var(--accent2)}
+  .st p{margin:0;font-size:14.5px}
+  .loop{text-align:center;color:var(--muted);font-size:14px;margin-top:-4px}
+  .link{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 18px;margin:10px 0}
+  .link h4{margin:0 0 4px;color:var(--t)}
+  .link .from{font-size:13px;color:var(--muted)}
+  .risk{background:var(--card);border:1px solid var(--line);border-right:4px solid #c0563f;border-radius:10px;padding:14px 18px;margin:10px 0}
+  .risk h4{margin:0 0 4px;color:#9a3f2c}
+  .risk .fix{margin-top:6px;background:#eaf4ec;padding:8px 12px;border-radius:6px;font-size:15px}
+  .quote{border-right:3px solid #ccc;padding-right:12px;color:var(--muted);font-style:italic}
+  table{width:100%;border-collapse:collapse;background:var(--card);font-size:15px}
+  th,td{border:1px solid var(--line);padding:9px 12px;text-align:right;vertical-align:top}
+  th{background:#f3efe9}
+  .note{background:#f5efe4;border-right:4px solid #c8964a;padding:12px 16px;border-radius:6px;font-size:15px}
+  ol li,ul li{margin-bottom:6px}
+  .biblio{font-size:14px;direction:ltr;text-align:left}
+  .biblio li{margin-bottom:5px}
+  a{color:var(--t)}
+  footer{margin-top:56px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">סוגיות בחינוך · עבודה מסכמת · הצעה מעשית</div>
+  <h1>נורמות משותפות שנבדקות במעשה</h1>
+  <p class="sub">מסגרת חינוכית שבה מורים ותלמידים בודקים יחד את מה שקורה בכיתה בפועל, ולומדים מתוך ניסיון מתועד ומשותף, ולא רק מתוך הדעות המוקדמות של המורה.</p>
+</header>
+
+<div class="thesis"><b>הרעיון:</b> מסכמים נורמות יחד עם התלמידים, ובודקים אותן באופן שוטף מול מה שקורה בכיתה בפועל. כך נוצרת מסגרת שבה <b>שני הצדדים</b> יכולים לבחון את המעשים, ונבנה <b>ניסיון משותף ומתועד</b> שאפשר ללמוד ממנו. ההגדרות של מה נכון כבר לא נשענות רק על התוכנית של המורה, אלא על מה שקרה ונבדק יחד.</div>
+
+<h2><span class="num">1.</span>מה כבר קיים, ומה חדש</h2>
+<p>לסכם נורמות עם תלמידים זו פרקטיקה מוכרת. בספרות המקצועית מבחינים בין <b>כללים</b>, שהם ציפיות שמגיעות מלמעלה ונאכפות באיום של תוצאות, לבין <b>נורמות</b>, שהן התחייבויות שהמשתתפים מנסחים בעצמם על התנהגויות שכולם מסכימים עליהן למען מטרה משותפת. יש גם טענה שכשמטילים על התלמידים אחריות לעיצוב הכללים, זה לא מוביל לסטנדרטים רופפים.</p>
+<div class="cmp">
+  <div class="col old"><h3>הפרקטיקה המוכרת</h3><ul>
+    <li>מנסחים נורמות בתחילת השנה.</li>
+    <li>תולים אותן בכיתה, ולפעמים חוזרים עליהן.</li>
+    <li>המורה מפרש מתי נורמה הופרה.</li>
+    <li>הנורמות נשארות קבועות.</li>
+  </ul></div>
+  <div class="col new"><h3>ההצעה</h3><ul>
+    <li>מנסחים נורמות יחד, <b>כולל התחייבויות של המורה</b>.</li>
+    <li><b>מתעדים</b> אירועים: גם המורה וגם התלמידים.</li>
+    <li><b>בודקים יחד</b>, באופן קבוע, איך הנורמות עבדו.</li>
+    <li><b>מעדכנים</b> את הנורמות ואת ההגדרות לפי מה שלמדו.</li>
+  </ul></div>
+</div>
+<p>החידוש הוא <b>הבדיקה השוטפת לפי מה שקרה בפועל</b>. ניסוח הנורמות בתחילת השנה לבד לא מספיק. הנורמות הופכות למשהו שבודקים מול אירועים מתועדים.</p>
+
+<h2><span class="num">2.</span>המחזור</h2>
+<div class="cycle">
+  <div class="st"><h4>ניסוח</h4><p>מנסחים יחד כמה נורמות קצרות. לכל נורמה מגדירים "איך זה נראה בפועל", כולל מה המורה מתחייב לעשות.</p></div>
+  <div class="st"><h4>תיעוד</h4><p>במשך שבוע או שבועיים, המורה וכמה תלמידים רושמים, כל אחד בנפרד, רגעים שבהם נורמה עבדה או לא עבדה.</p></div>
+  <div class="st"><h4>בדיקה</h4><p>בשיחה קצרה וקבועה קוראים את הדיווחים. בודקים במה הם דומים ובמה הם שונים, ומה אפשר ללמוד מזה.</p></div>
+  <div class="st"><h4>עדכון</h4><p>מחדדים את ההגדרה של הנורמה, משנים אותה או מוסיפים נורמה. רושמים את השינוי ואת הסיבה שלו.</p></div>
+</div>
+<p class="loop">↺ חוזרים למחזור. התיעוד המצטבר הוא "הניסיון המשותף" של הכיתה.</p>
+
+<h2><span class="num">3.</span>איך המסגרת עונה על הממצאים</h2>
+<div class="link">
+  <h4>אותן מילים, מושגים אחרים</h4>
+  <p>כשמנסחים יחד ובודקים מול מקרים, מבינים מה "כבוד" או "סדר" אומרים בפועל. לא מסתפקים בהסכמה על המילה. למשל, ההבדל בין "כבוד לתפקיד" לבין "לראות אותי כאדם" עולה כשבודקים אירוע מסוים.</p>
+  <div class="from">ראו: <a href="same-words-different-concepts.html">אותן מילים, מושגים אחרים</a></div>
+</div>
+<div class="link">
+  <h4>תוכנית מול מעשה</h4>
+  <p>התוכנית של המורה כבר לא הבסיס היחיד. היא הופכת להשערה שבודקים מול מה שקרה, ומשתנה לפי מה שעולה. כך מצמצמים את הפער בין התאוריה המוצהרת לבין התאוריה בשימוש, כפי שארגיריס ושון תיארו.</p>
+  <div class="from">ראו: <a href="program-vs-practice.html">תוכנית מול מעשה</a></div>
+</div>
+<div class="link">
+  <h4>סמכות שניתנת בתנאים</h4>
+  <p>לפי הרג'ונן (2011), התלמידים מסכימים לסמכות המורה כשהדרישות שלהם מתמלאות. במסגרת הזו, התנאים הסמויים האלה הופכים לגלויים, ובודקים אותם יחד. הסמכות של המורה נשענת על הסכמה שמתחדשת.</p>
+  <div class="from">ראו: <a href="teacher-authority-perceptions.html">מרות המורה</a></div>
+</div>
+<div class="link">
+  <h4>דיווחים משותפים חושפים את הפער</h4>
+  <p>במחקר מ-UAB, המרצים והסטודנטים דיווחו על אירועים קריטיים, ואחרי שישה שבועות קראו את הדיווחים אלה של אלה. התברר שכל צד דיווח על אירועים אחרים. המסגרת המוצעת משתמשת באותו מנגנון: היא חושפת את הפער, ואז אפשר לדבר עליו.</p>
+  <div class="from">ראו: <a href="program-vs-practice.html">תוכנית מול מעשה</a>, סעיף 4</div>
+</div>
+<div class="link">
+  <h4>מה פוגע בסמכות בעיני התלמידים</h4>
+  <p>לפי הממצאים, התלמידים מייחסים בעיות להתנהגות של המורה, למשל לחוסר הוגנות. התנהגות כופה מורידה את הקרבה, ולא מחזקת את ההשפעה של המורה. לכן חשוב שהנורמות יכללו גם התחייבויות של המורה, ושהבדיקה תכלול גם אותו.</p>
+  <div class="from">ראו: <a href="teachers-vs-students-comparison.html">מסמך ההשוואה</a></div>
+</div>
+
+<h2><span class="num">4.</span>שלושה סיכונים, ואיך להתמודד איתם</h2>
+<div class="risk">
+  <h4>שיתוף מדומה</h4>
+  <p>מורה אחד תיאר שגם כשדיבר על ניסוח נורמות משותף, הייתה לו רשימה משלו בראש, והוא רצה בסתר שהתלמידים יגיעו מהר לכללים שלו. אם זה קורה, התלמידים מזהים את זה, והמסגרת מאבדת את האמינות שלה.</p>
+  <div class="fix"><b>התמודדות:</b> לומר בגלוי אילו נורמות לא פתוחות לדיון, למשל בגלל בטיחות או תקנון בית הספר, ובאילו התלמידים באמת קובעים.</div>
+</div>
+<div class="risk">
+  <h4>רק התלמידים נבדקים</h4>
+  <p>אם רק ההתנהגות של התלמידים נבדקת, הם יראו בבדיקה עוד כלי שליטה.</p>
+  <div class="fix"><b>התמודדות:</b> לכלול בנורמות התחייבויות של המורה, למשל "המורה לא צועק" או "המורה מסביר למה". גם הן נבדקות באותו מחזור.</div>
+</div>
+<div class="risk">
+  <h4>משפט על אנשים</h4>
+  <p>אם הבדיקה הופכת למשפט על תלמיד מסוים, היא תפגע בקשר. לפי וובלס, אחרי הערה צריך לשקם את הקשר. זה חשוב במיוחד אצל תלמידים שרגישים יותר לפגיעה בכבוד.</p>
+  <div class="fix"><b>התמודדות:</b> המיקוד צריך להיות שאלות כמו "איך הנורמה עבדה השבוע" ו"מה למדנו", ולא מי הפר אותה. בתיעוד לא כותבים שמות.</div>
+</div>
+
+<h2><span class="num">5.</span>דוגמה לנורמה מנוסחת</h2>
+<table>
+  <tr><th>נורמה</th><th>איך זה נראה בפועל: תלמידים</th><th>איך זה נראה בפועל: המורה</th></tr>
+  <tr><td><b>מכבדים זה את זה</b></td><td>לא מפריעים כשמישהו מדבר. מבקשים עזרה בלי להעליב.</td><td>פונה לתלמידים בשם. לא מעיר לתלמיד מול כל הכיתה בצורה שמביכה אותו. מסביר למה ביקש משהו.</td></tr>
+  <tr><td><b>כולם מבינים לפני שממשיכים</b></td><td>שואלים כשלא מבינים. עוזרים לחבר שלא הבין.</td><td>בודק הבנה לפני שעובר לנושא הבא. מסביר בדרך אחרת כשההסבר הראשון לא עבד.</td></tr>
+</table>
+<p class="note">הדוגמה ממחישה את העיקרון: כל נורמה מנוסחת עם "איך זה נראה בפועל" לשני הצדדים. כך אפשר לבדוק אותה מול אירועים, והמילה כבר לא נשארת פתוחה לפרשנות של כל צד.</p>
+
+<h2><span class="num">6.</span>איך זה משתלב בעבודה המסכמת</h2>
+<ul>
+  <li><b>כהצעה מעשית שחותמת את העבודה:</b> מסגרת של "ניסיון משותף ומתועד", שמחליפה הגדרות שנקבעות מראש בלמידה מתוך מה שקרה.</li>
+  <li><b>כרכיב אמפירי קטן:</b> ניסיון של כמה שבועות בכיתה י"א. אפשר לתעד את התהליך ולהציג בעבודה את ההבדלים בין הדיווחים של המורה לבין הדיווחים של התלמידים, ואת השינויים שנעשו בנורמות. לפני כן צריך לבדוק עם המרצה ועם בית הספר אילו אישורים נדרשים.</li>
+  <li><b>כחיבור לתאוריה:</b> המסגרת היא מימוש מעשי של התפיסה שסמכות נבנית במשא ומתן (Pace & Hemmings), ושל "הסמכות החדשה" של עומר, שמבוססת על נוכחות ולא על כוחנות.</li>
+</ul>
+
+<h2>מקורות</h2>
+<ul class="biblio">
+  <li>Establishing classroom norms to enhance students' collective efficacy (2024). <i>Edutopia</i>. — <a href="https://www.edutopia.org/article/creating-classroom-norms-students">link</a></li>
+  <li>Rules and learning. <i>ASCD Educational Leadership</i>. — <a href="https://ascd.org/el/articles/-rules-and-learning">link</a></li>
+  <li>Creating classroom community agreements in the middle grades (2026). <i>Edutopia</i>. — <a href="https://www.edutopia.org/article/student-created-community-agreements-middle-grades">link</a></li>
+  <li>Why classroom agreements. <i>ASCD</i>. — <a href="https://www.ascd.org/el/articles/why-classroom-agreements">link</a></li>
+  <li>Norm co-creation; Building collaborative classroom norms. Greater Good in Education (UC Berkeley). — <a href="https://ggie.berkeley.edu/practice/building-collaborative-classroom-norms">link</a></li>
+  <li>Using shared reports to explore the nature and resolution of critical incidents (UAB). — <a href="https://portalrecerca.uab.cat/ca/publications/using-shared-reports-to-explore-the-nature-and-resolution-of-crit/">link</a></li>
+  <li>Harjunen, E. (2011). Students' consent to a teacher's pedagogical authority. <i>Scandinavian Journal of Educational Research, 55</i>(4), 403–424.</li>
+  <li>Argyris, C., & Schön, D. A. (1974). <i>Theory in Practice</i>.</li>
+  <li>Pace, J. L., & Hemmings, A. (2007). Understanding authority in classrooms. <i>Review of Educational Research, 77</i>(1), 4–27.</li>
+  <li>Wubbels, T. (2017). A knowledge base for teachers on teacher-student relationships. Springer.</li>
+  <li>עומר, ח. <i>הסמכות החדשה</i>.</li>
+</ul>
+
+<footer>הצעה מעשית לעבודה המסכמת בקורס "סוגיות בחינוך". דצמבר 2026. · <a href="program-vs-practice.html">תוכנית מול מעשה</a> · <a href="index.html">חזרה לעמוד הראשי</a></footer>
+</div>
+</body>
+</html>
