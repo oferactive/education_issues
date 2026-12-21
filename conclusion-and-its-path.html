@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>המסקנה ואיך הגעתי אליה: מניסיון מתועד ללמידה משותפת</title>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
+<style>
+  :root{--ink:#1d2430;--muted:#5b6575;--t:#2f5d8a;--s:#2e6b3d;--accent2:#7a3b2e;--line:#e3e7ee;--bg:#fbfaf7;--card:#fff}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:"Heebo",system-ui,sans-serif;line-height:1.8;font-size:16.5px}
+  .wrap{max-width:900px;margin:0 auto;padding:48px 24px 80px}
+  header{border-bottom:2px solid var(--ink);padding-bottom:20px;margin-bottom:26px}
+  .kicker{color:var(--accent2);font-weight:500;font-size:14px}
+  h1{font-family:"Frank Ruhl Libre",serif;font-size:34px;line-height:1.25;margin:6px 0 10px}
+  .sub{color:var(--muted);margin:0}
+  h2{font-family:"Frank Ruhl Libre",serif;font-size:25px;margin:46px 0 10px;padding-top:8px;border-top:1px solid var(--line)}
+  h2 .num{color:var(--accent2);margin-left:8px}
+  .statement{background:var(--card);border:1px solid var(--line);border-right:6px solid var(--accent2);padding:20px 24px;border-radius:10px;font-family:"Frank Ruhl Libre",serif;font-size:20px;line-height:1.7}
+  .statement .by{display:block;margin-top:10px;font-family:"Heebo",sans-serif;font-size:13.5px;color:var(--muted)}
+  .parts{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin:16px 0}
+  @media(max-width:720px){.parts{grid-template-columns:1fr}}
+  .part{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px}
+  .part h4{margin:0 0 6px;color:var(--accent2)}
+  .part p{margin:0;font-size:15px}
+  .timeline{position:relative;margin:20px 0;padding-right:30px}
+  .timeline::before{content:"";position:absolute;right:9px;top:6px;bottom:6px;width:2px;background:var(--line)}
+  .stage{position:relative;margin:0 0 22px}
+  .stage::before{content:"";position:absolute;right:-27px;top:8px;width:14px;height:14px;border-radius:50%;background:var(--card);border:3px solid var(--t)}
+  .stage.mine::before{border-color:var(--accent2);background:var(--accent2)}
+  .stage h3{margin:0 0 4px;font-size:18px}
+  .stage .doc{font-size:13.5px}
+  .stage .doc a{color:var(--t)}
+  .stage .found{margin:6px 0 0}
+  .stage .led{margin-top:6px;background:#f3efe9;border-radius:6px;padding:8px 12px;font-size:15px}
+  .stage .led b{color:var(--accent2)}
+  .tag{display:inline-block;font-size:12px;padding:1px 9px;border-radius:20px;font-weight:500;margin-right:6px;vertical-align:middle}
+  .tag.src{background:#eef3f9;color:var(--t)}
+  .tag.mine{background:#f6ece8;color:var(--accent2)}
+  .chain{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:16px 20px}
+  .chain ol{margin:0}
+  .note{background:#f5efe4;border-right:4px solid #c8964a;padding:12px 16px;border-radius:6px;font-size:15px}
+  ul li,ol li{margin-bottom:6px}
+  a{color:var(--t)}
+  footer{margin-top:56px;color:var(--muted);font-size:13.5px;border-top:1px solid var(--line);padding-top:16px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="kicker">סוגיות בחינוך · עבודה מסכמת · מסקנה</div>
+  <h1>מניסיון מתועד ללמידה משותפת</h1>
+  <p class="sub">המסקנה שאליה הגעתי, ואיך היא נבנתה, שלב אחר שלב, מתוך החומר שנאסף.</p>
+</header>
+
+<h2><span class="num">1.</span>המסקנה</h2>
+<div class="statement">
+  נראה שהרעיון של לסכם נורמות עם תלמידים ולבחון אותן באופן שוטף על פי קיומן מאפשר ליצור מסגרת חינוכית שבה יש בחינה של המעשים שקורים, שגם התלמידים וגם המורים יכולים לבחון, וליצור מסגרת מוסכמת של ניסיון מתועד ולמידה על פי ניסיון, ולא רק על פי דעות מוקדמות של המורים.
+  <span class="by">המסקנה כפי שניסחתי אותה</span>
+</div>
+
+<p>במסקנה יש שלושה רכיבים:</p>
+<div class="parts">
+  <div class="part"><h4>בחינה משותפת של המעשים</h4><p>מה שנבדק הוא מה שקורה בכיתה בפועל, ושני הצדדים בודקים אותו. ההערכה כבר לא שייכת רק לאחד מהם.</p></div>
+  <div class="part"><h4>ניסיון מתועד ומוסכם</h4><p>האירועים נרשמים, ונוצר מאגר משותף שאפשר לחזור אליו. הזיכרון של כל צד כבר לא המקור היחיד.</p></div>
+  <div class="part"><h4>למידה מניסיון ולא מדעות מוקדמות</h4><p>התוכנית והאידיאל של המורה הופכים להשערה שבודקים ומעדכנים, ולא לנקודת מוצא קבועה.</p></div>
+</div>
+<p>המסקנה לא הייתה ידועה בתחילת הדרך. היא נבנתה בהדרגה, מתוך השאלות שעלו בכל שלב ומתוך הממצאים שנמצאו. בסעיף הבא אני מתאר את הדרך הזו.</p>
+
+<h2><span class="num">2.</span>איך המסקנה נוצרה</h2>
+<p style="font-size:14.5px;color:var(--muted)"><span class="tag src">ממצא</span> מה שעלה מהמקורות. <span class="tag mine">תובנה</span> שאלה או רעיון שהעליתי בעצמי בדרך. כל שלב מקושר למסמך שבו הוא מפורט.</p>
+
+<div class="timeline">
+
+  <div class="stage">
+    <h3>שלב 1: נקודת המוצא <span class="tag src">ממצא</span></h3>
+    <div class="doc">מסמך: <a href="teacher-student-literature.html">יחסי הגומלין בין מורה לתלמיד – סקירת מקורות</a></div>
+    <p class="found">התחלתי מהנושא הכללי, יחסי הגומלין בין מורה לתלמיד. הסקירה הראתה שאיכות הקשר משפיעה על המעורבות ועל ההישגים של התלמידים (Roorda ועמיתיו, 2011). היא גם הראתה שיש מסורת פילוסופית שרואה ביחס בין מורה לתלמיד מפגש ולא רק העברת ידע (בובר, נודינגס).</p>
+    <div class="led"><b>לאן זה הוביל:</b> הקשר חשוב, אבל לא ברור מי קובע מה נחשב "קשר טוב".</div>
+  </div>
+
+  <div class="stage mine">
+    <h3>שלב 2: בחירת המיקוד: הפער בתפיסת המרות <span class="tag mine">תובנה</span></h3>
+    <div class="doc">מסמך: <a href="teacher-authority-perceptions.html">מרות המורה בעיני המורה ובעיני התלמיד</a></div>
+    <p class="found">בחרתי להעמיק בשאלה איך מורים תופסים את המרות שלהם, לעומת האופן שבו התלמידים תופסים אותה. ההשערה שלי הייתה שההבדלים נובעים מציפיות ומתרבות. הספרות חיזקה את הכיוון: סמכות בכיתה נבנית בתהליך של משא ומתן בין מורים לתלמידים (Pace & Hemmings, 2007), והתלמידים מעניקים אותה בתנאים, לפי דרישות שלהם (Harjunen, 2011).</p>
+    <div class="led"><b>לאן זה הוביל:</b> אם הסמכות תלויה בהסכמה של התלמידים, צריך להבין לפי מה הם מחליטים.</div>
+  </div>
+
+  <div class="stage">
+    <h3>שלב 3: היחסים נבנים מאינטראקציות <span class="tag src">ממצא</span></h3>
+    <div class="doc">מסמך: <a href="wubbels-knowledge-base-summary.html">סיכום הפרק של וובלס</a></div>
+    <p class="found">לפי וובלס, היחסים הם המשמעות הכללית שמצטברת מהאינטראקציות לאורך זמן. היחסים הקיימים קובעים גם איך יתפרש המסר הבא. התנהגות כופה מורידה את הקרבה, ולא מגדילה את ההשפעה של המורה.</p>
+    <div class="led"><b>לאן זה הוביל:</b> היחסים נבנים ממעשים שקורים בפועל, ולא מהכוונות של המורה.</div>
+  </div>
+
+  <div class="stage mine">
+    <h3>שלב 4: איך התלמידים בונים מודל של המורה? <span class="tag mine">תובנה</span></h3>
+    <div class="doc">מסמך: <a href="student-evaluation-parameters.html">לפי מה תלמידים מעריכים את המורים שלהם?</a></div>
+    <p class="found">שמתי לב שרוב הפרמטרים במחקר מגיעים מנקודת המבט של המבוגרים. שאלתי איך התלמידים עצמם בונים את המודל שלהם, כי הם צעירים ובלי ניסיון חיים. התברר ששאלון QTI אמנם מודד את התפיסה של התלמידים, אבל לפי צירים שהחוקרים קבעו מראש. כשנותנים לתלמידים לנסח בעצמם, עולים פרמטרים מעשיים יותר: האם המורה מלמד טוב, האם הוא הוגן, האם הוא שולט בכיתה (Beishuizen ועמיתיו, 2001; מחקרים פיניים). המודל שלהם גם משתנה עם הגיל, ובשלב מסוים הם רואים בעצמם סמכות ידע (Raviv & Bar-Tal).</p>
+    <div class="led"><b>לאן זה הוביל:</b> תלמידים בונים את המודל שלהם מלמטה, מתוך מה שהם רואים.</div>
+  </div>
+
+  <div class="stage">
+    <h3>שלב 5: הצד של המורים, וההשוואה בין הצדדים <span class="tag src">ממצא</span></h3>
+    <div class="doc">מסמכים: <a href="teacher-perspective-parameters.html">הפרמטרים של המורים</a> · <a href="teachers-vs-students-comparison.html">מה מדגישים המורים ומה מדגישים התלמידים</a></div>
+    <p class="found">ההשוואה הראתה שמורים ותלמידים מסכימים על המורה האידיאלי, אבל חלוקים על השאלה איפה המורה עומד בפועל. מורים רואים את עצמם כסמכות ידע יותר ממה שהתלמידים רואים אותם (Raviv & Bar-Tal, 2003). כשהסמכות נפגעת, המורים מאשימים גורמים חיצוניים, והתלמידים מגיבים להתנהגות של המורה.</p>
+    <div class="led"><b>לאן זה הוביל:</b> הפער גדול במיוחד בשאלה מה גרם למה שקרה.</div>
+  </div>
+
+  <div class="stage mine">
+    <h3>שלב 6: גם כשמסכימים, לא מתכוונים לאותו דבר <span class="tag mine">תובנה</span></h3>
+    <div class="doc">מסמך: <a href="same-words-different-concepts.html">אותן מילים, מושגים אחרים</a></div>
+    <p class="found">ביקשתי לבדוק דווקא את הנושאים שבהם נראה שיש הסכמה. התברר שגם שם כל צד מתכוון לרעיון אחר. אצל המורה, "כבוד" הוא כבוד לתפקיד, ואצל התלמיד זה להיראות כאדם (Audley, 2020). "סדר" אצל המורה הוא תוצאה של שליטה, ואצל התלמיד הוא תוצאה של הוגנות (Miller ועמיתיו, 2000). ההסכמה על המורה האידיאלי יכולה להיות בחלקה תוצר של השאלון: כששני הצדדים מקבלים את אותן מילים, הם מסכימים עליהן.</p>
+    <div class="led"><b>לאן זה הוביל:</b> כדי שתהיה הסכמה אמיתית, צריך לבדוק מה כל צד מתכוון בפועל, ולא להסתפק בהסכמה על המילים.</div>
+  </div>
+
+  <div class="stage mine">
+    <h3>שלב 7: תוכנית מול מעשה, ושורש משותף <span class="tag mine">תובנה</span></h3>
+    <div class="doc">מסמך: <a href="program-vs-practice.html">תוכנית מול מעשה</a></div>
+    <p class="found">כאן ניסחתי את ההבחנה המרכזית. המורים מדברים במונחים של <b>תוכנית</b> שהם בנו מניסיון חיים מצטבר. התלמידים מדברים במונחים של <b>מה שקורה בפועל</b>. אבל גם התוכנית של המורה נבנתה מאירועים שקרו לו, כך שלשני הצדדים יש אותו שורש: פעולות שקורות בפועל. שמתי לב גם לא-סימטריה בשיטת המחקר: את המורים שואלים על ציפיות, ואת התלמידים על דעתם על מורה מסוים. שאלתי אם מורים שיישאלו על הניסיון שלהם בפועל יגיעו לתוצאות דומות לתלמידים. מחקר על אירועים קריטיים (UAB) הראה שגם כששני הצדדים מדווחים על אותם שבועות, כל אחד שם לב לאירועים אחרים. הערכתי היא שהניסיון המשותף יצמצם את הפער בתיאור של מה שקרה, אבל לא בפירוש שלו. הדבר שעזר במחקר היה המנגנון שבו הצדדים קראו את הדיווחים אלה של אלה.</p>
+    <div class="led"><b>לאן זה הוביל:</b> אם השורש משותף, והפער הוא בעיקר בפירוש, צריך מקום שבו הדיווחים של שני הצדדים נפגשים ונבדקים יחד.</div>
+  </div>
+
+  <div class="stage mine">
+    <h3>שלב 8: המסקנה <span class="tag mine">תובנה</span></h3>
+    <div class="doc">מסמך מעשי: <a href="shared-norms-framework.html">נורמות משותפות שנבדקות במעשה</a></div>
+    <p class="found">מכאן עלה הרעיון: לסכם נורמות עם התלמידים, ולבדוק אותן באופן שוטף מול מה שקורה בפועל. כך המעשים, שהם השורש המשותף, הופכים לבסיס גלוי ומתועד ששני הצדדים בודקים. ההבנה של כל צד נבנית מהניסיון המשותף, והדעות המוקדמות של המורה הופכות להשערה שאפשר לבדוק.</p>
+  </div>
+
+</div>
+
+<h2><span class="num">3.</span>שרשרת הטיעון בקיצור</h2>
+<div class="chain">
+<ol>
+  <li>הסמכות בכיתה נבנית במשא ומתן, והתלמידים מעניקים אותה בתנאים.</li>
+  <li>היחסים בין המורה לתלמידים נבנים מאינטראקציות שמצטברות, כלומר ממעשים.</li>
+  <li>התלמידים שופטים את המורה לפי מה שהם רואים בפועל. המורים שופטים את עצמם לפי תוכנית ואידיאל שבנו מניסיון קודם.</li>
+  <li>לכן גם כשהצדדים מסכימים על מילים, הם מתכוונים למושגים שונים. כשמשהו משתבש, כל צד מסביר אותו אחרת.</li>
+  <li>בכל זאת, לשני הצדדים יש שורש משותף: אותם אירועים בכיתה.</li>
+  <li>מכאן שהדרך לצמצם את הפער היא להפוך את האירועים לבסיס משותף, גלוי ומתועד, ששני הצדדים בודקים יחד.</li>
+  <li><b>נורמות שמנוסחות יחד ונבדקות באופן שוטף מול מה שקורה בפועל הן מסגרת כזו.</b></li>
+</ol>
+</div>
+
+<h2><span class="num">4.</span>מה המסקנה לא טוענת, ומה עוד פתוח</h2>
+<ul>
+  <li><b>היא לא טוענת שהפער ייעלם.</b> לפי מחקר האירועים הקריטיים, גם עם ניסיון משותף כל צד שם לב לדברים אחרים. המטרה היא לחשוף את הפער ולדבר עליו, ולא לבטל אותו.</li>
+  <li><b>היא לא מבטלת את הסמכות של המורה.</b> המורה עדיין אחראי למסגרת, וחלק מהנורמות לא פתוחות לדיון. מה שמשתנה הוא שהסמכות נשענת על הסכמה שמתחדשת, ולא רק על התפקיד.</li>
+  <li><b>חלק מהממצאים לא נעשו בבית ספר.</b> המחקר על אירועים קריטיים נעשה באקדמיה, והמחקר על מקור התפיסות של מורים נעשה על מורים ברפואה.</li>
+  <li><b>המסגרת לא נבדקה.</b> היא נבנתה מתוך הספרות, וצריך לנסות אותה. ניסיון של כמה שבועות בכיתה י"א יכול לשמש רכיב אמפירי ראשוני בעבודה.</li>
+</ul>
+<p class="note">לפני שמנסים את המסגרת עם תלמידים כרכיב בעבודה, צריך לבדוק עם המרצה ועם בית הספר אילו אישורים נדרשים.</p>
+
+<footer>מסקנת העבודה המסכמת בקורס "סוגיות בחינוך". דצמבר 2026. · <a href="shared-norms-framework.html">המסגרת המעשית</a> · <a href="index.html">חזרה לעמוד הראשי</a></footer>
+</div>
+</body>
+</html>
