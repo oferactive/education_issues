@@ -34,8 +34,8 @@
 | [`teachers-vs-students-comparison.html`](https://oferactive.github.io/education_issues/teachers-vs-students-comparison.html) | השוואה: מה מדגישים המורים ומה מדגישים התלמידים, ותובנות לעבודה |
 | [`same-words-different-concepts.html`](https://oferactive.github.io/education_issues/same-words-different-concepts.html) | אותן מילים, מושגים אחרים: מקור ההבדל במושגים של מורים ותלמידים בנושאים שבהם נראה שיש הסכמה |
 | [`program-vs-practice.html`](https://oferactive.github.io/education_issues/program-vs-practice.html) | תוכנית מול מעשה: מקור המושגים אצל מורים ותלמידים, הא-סימטריה בשאלות המחקר, וההשערה על שאלה לגבי הניסיון בפועל |
-| [`shared-norms-framework.html`](https://oferactive.github.io/education_issues/shared-norms-framework.html) | הצעה מעשית: נורמות משותפות שנבדקות באופן שוטף מול מה שקורה בפועל, כמסגרת של ניסיון משותף ומתועד |
-| [`conclusion-and-its-path.html`](https://oferactive.github.io/education_issues/conclusion-and-its-path.html) | מסקנת העבודה: מניסיון מתועד ללמידה משותפת, ואיך המסקנה נבנתה מתוך החומר שנאסף |
+| [`conclusion-and-its-path.html`](https://oferactive.github.io/education_issues/conclusion-and-its-path.html) | המסקנה: תוכנית מניסיון (מורים) מול מעשה בפועל (תלמידים), ואיך הגעתי אליה |
+| [`shared-norms-framework.html`](https://oferactive.github.io/education_issues/shared-norms-framework.html) | ההצעה שנובעת מהמסקנה: נורמות משותפות שנבדקות באופן שוטף מול מה שקורה בפועל |
 | `lamm-ideologies-pairwise-comparison.html` | השוואה בין האידיאולוגיות החינוכיות של צבי לם |
 | `observation-report-template.html` | תבנית לדוח תצפית |
 
