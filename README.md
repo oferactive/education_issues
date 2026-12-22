@@ -55,3 +55,9 @@
 - Hofstede, G. (1986). Cultural differences in teaching and learning. *International Journal of Intercultural Relations, 10*(3), 301–320.
 - Wubbels, T. (2017). A knowledge base for teachers on teacher-student relationships. In L. Florian & N. Pantić (Eds.), *Teacher Education for the Changing Demographics of Schooling* (Vol. 2, pp. 67–81). Springer.
 - עומר, ח. *הסמכות החדשה*.
+
+## מחוץ לעבודה
+
+| קובץ | תיאור |
+|------|-------|
+| [`deepening-questions.html`](https://oferactive.github.io/education_issues/deepening-questions.html) | שאלות להעמקה ולמחקר המשך, שאינן חלק מהעבודה המסכמת |
