@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>יומן השיחה: הדרך שנעשתה</title>
+<title>יומן הפעולות עם AI</title>
 <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700&family=Frank+Ruhl+Libre:wght@500;700&display=swap" rel="stylesheet">
 <style>
   :root{--ink:#1d2430;--muted:#5b6575;--t:#2f5d8a;--s:#2e6b3d;--accent2:#7a3b2e;--line:#e3e7ee;--bg:#fbfaf7;--card:#fff}
@@ -24,13 +24,13 @@
   .when b{display:block;color:var(--accent2);font-size:15px}
   .entry h3{margin:0 0 6px;font-size:17px}
   .row{margin:4px 0;font-size:15px}
-  .row .lbl{display:inline-block;min-width:62px;font-weight:700;color:var(--muted);font-size:13px}
+  .row .lbl{display:inline-block;min-width:76px;font-weight:700;color:var(--muted);font-size:13px}
   .row.idea .lbl{color:var(--accent2)}
   .row.res .lbl{color:var(--s)}
   .entry.key{border-right:5px solid var(--accent2)}
   .entry.tech{background:#f7f7f4}
   .badge{display:inline-block;font-size:11.5px;padding:1px 8px;border-radius:20px;font-weight:500;margin-right:6px;vertical-align:middle}
-  .b-doc{background:#eef3f9;color:var(--t)} .b-idea{background:#f6ece8;color:var(--accent2)} .b-tech{background:#ececec;color:#555} .b-chat{background:#eaf4ec;color:var(--s)}
+  .b-doc{background:#eef3f9;color:var(--t)} .b-idea{background:#f6ece8;color:var(--accent2)} .b-tech{background:#ececec;color:#555} .b-check{background:#fdf0cf;color:#6d4c00} .b-chat{background:#eaf4ec;color:var(--s)}
   .legend{font-size:13.5px;color:var(--muted)}
   .summary{background:var(--card);border:1px solid var(--line);border-right:5px solid var(--accent2);padding:14px 20px;border-radius:8px}
   a{color:var(--t)}
@@ -41,256 +41,424 @@
 <div class="wrap">
 <header>
   <div class="kicker">סוגיות בחינוך · יומן</div>
-  <h1>יומן השיחה: הדרך שנעשתה</h1>
-  <p class="sub">תיעוד ההיסטוריה של השיחה שבה נבנו חומרי העבודה המסכמת. לכל בקשה רשומים המועד, תקציר, הרעיון שעמד מאחוריה, ומה הייתה התוצאה של הפעולות שבוצעו. השעות לפי שעון ישראל.</p>
+  <h1>יומן הפעולות עם AI</h1>
+  <p class="sub">תיעוד של העבודה עם Claude על העבודה המסכמת. לכל כניסה רשומים המועד, מה התבקש, הרעיון שמאחורי הבקשה ומה קרה. <b>הכניסות החדשות מופיעות ראשונות.</b> השעות לפי שעון ישראל.</p>
 </header>
 
-<div class="summary"><b>בקצרה:</b> השיחה התחילה בבקשה למצוא את המקורות המרכזיים על יחסי מורה-תלמיד, והתמקדה בפער בתפיסת המרות בין מורים לתלמידים. בהמשך עלתה השאלה איך התלמידים בונים מודל של המורה, ונבנו טבלאות של הפרמטרים שבהם משתמשת כל קבוצה. מהטבלאות האלה נבנה ניתוח של המושגים השונים, וממנו נוסחה המסקנה: המורים מדברים במונחים של תוכנית שבנו מניסיון חיים מצטבר, והתלמידים במונחים של המעשים בפועל. מהמסקנה נגזרה הצעה לנורמות משותפות שנבדקות במעשה. לבסוף נוסף דיון במסגרת עצמה: מהו בית ספר, ומה הניסיונות להסכים על המטרות שלו. במקביל הוקם מאגר GitHub ואתר שמרכז את כל המסמכים.</div>
+<div class="summary"><b>בקצרה:</b> השיחה התחילה בבקשה למצוא את המקורות המרכזיים על יחסי מורה-תלמיד, והתמקדה בפער בתפיסת המרות בין מורים לתלמידים. בהמשך עלתה השאלה איך התלמידים בונים מודל של המורה, ונבנו טבלאות של הפרמטרים שבהם משתמשת כל קבוצה. מהטבלאות האלה נבנה ניתוח של המושגים השונים, וממנו נוסחה המסקנה: המורים מדברים במונחים של תוכנית שבנו מניסיון חיים מצטבר, והתלמידים במונחים של המעשים בפועל. מהמסקנה נגזרה הצעה לנורמות משותפות שנבדקות במעשה. לבסוף נוסף דיון במסגרת עצמה: מהו בית ספר, ומה הניסיונות להסכים על המטרות שלו. במקביל הוקם מאגר GitHub ואתר שמרכז את כל המסמכים. אחר כך נכתבה העבודה להגשה, ובשלב האחרון נבדקו המקורות שלה מול הטקסט המקורי, והתחיל תיקון של אי-ההתאמות.</div>
 
-<p class="legend"><span class="badge b-doc">מסמך</span> נוצר או עודכן מסמך · <span class="badge b-idea">רעיון</span> תובנה או מסקנה שהעליתי · <span class="badge b-chat">תשובה</span> תשובה בשיחה בלבד · <span class="badge b-tech">טכני</span> מאגר, אתר, הרשאות</p>
+<p class="legend"><span class="badge b-doc">מסמך</span> נוצר או עודכן מסמך · <span class="badge b-idea">רעיון</span> תובנה או מסקנה שהעליתי · <span class="badge b-chat">תשובה</span> תשובה בשיחה בלבד · <span class="badge b-check">בדיקה</span> בדיקה של מקורות או קבצים · <span class="badge b-tech">טכני</span> מאגר, אתר, הרשאות</p>
 
 <div class="phases">
-  <a href="#p1">שלב א: מקורות ומרות</a>
-  <a href="#p2">שלב ב: וובלס והמודל של התלמיד</a>
-  <a href="#p3">שלב ג: מאגר ואתר</a>
-  <a href="#p4">שלב ד: פרמטרים והשוואה</a>
-  <a href="#p5">שלב ה: מושגים, מסקנה והצעה</a>
+  <a href="#p8">שלב ח: בדיקת המקורות</a>
+  <a href="#p7">שלב ז: כתיבת העבודה</a>
   <a href="#p6">שלב ו: המסגרת: מהו בית ספר</a>
+  <a href="#p5">שלב ה: מושגים, מסקנה והצעה</a>
+  <a href="#p4">שלב ד: פרמטרים והשוואה</a>
+  <a href="#p3">שלב ג: מאגר ואתר</a>
+  <a href="#p2">שלב ב: וובלס והמודל של התלמיד</a>
+  <a href="#p1">שלב א: מקורות ומרות</a>
 </div>
 
-<h2 id="p1">שלב א: מקורות ומרות (16.11.2026)</h2>
-
-<div class="entry">
-  <div class="when"><b>19:53</b>16.11.2026</div>
-  <div><h3>חיפוש המקורות המרכזיים <span class="badge b-chat">תשובה</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>ביקשתי למצוא את הפרסומים והטקסטים העיקריים בנושא "יחסי הגומלין בין מורה לתלמיד" לעבודה המסכמת בקורס.</div>
-    <div class="row idea"><span class="lbl">הרעיון</span>לבנות בסיס ספרותי לעבודה לפני שבוחרים מיקוד.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>קיבלתי בשיחה רשימת מקורות בשלוש קבוצות. בסיס פילוסופי: בובר, נודינגס, קורצ'אק, רוג'רס ופריירה. מחקר אמפירי: Roorda, Cornelius-White, וובלס ופיאנטה. מקורות ישראליים: עומר, אביעזר וזיו, נוטוב, המגזר הבדואי ו-TALIS. בנוסף, הצעה למבנה העבודה.</div>
-  </div>
-</div>
-
-<div class="entry">
-  <div class="when"><b>19:56</b>16.11.2026</div>
-  <div><h3>בקשה למסמך על המרות <span class="badge b-idea">רעיון</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>ביקשתי מסמך שאפשר לשתף, שמתמקד בשאלה איך מורים תופסים את עצמם ואת המרות שלהם, לעומת האופן שבו התלמידים רואים את המרות הזו.</div>
-    <div class="row idea"><span class="lbl">הרעיון</span>ההשערה שלי: יש הבדלים רבים בין שני הצדדים, והם נובעים מציפיות ומתרבות.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>החיפוש התחיל, ועצרתי אותו כדי לשנות את סדר העבודה.</div>
-  </div>
-</div>
-
-<div class="entry">
-  <div class="when"><b>19:57</b>16.11.2026</div>
-  <div><h3>שני מסמכים: קודם המקורות, אחר כך המרות <span class="badge b-doc">מסמך</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>ביקשתי קודם מסמך עם המידע שנמצא, ואחריו מסמך נפרד על המרות.</div>
-    <div class="row idea"><span class="lbl">הרעיון</span>להפריד בין סקירה כללית לבין העמקה בנושא שבחרתי.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>נוצרו שני מסמכים. <a href="teacher-student-literature.html">סקירת המקורות</a>. <a href="teacher-authority-perceptions.html">מרות המורה בעיני המורה ובעיני התלמיד</a>, שכולל את פייס והמינגס, הרג'ונן, שאלון QTI, הופסטדה וההקשר הישראלי. שניהם נשמרו בפרויקט.</div>
-  </div>
-</div>
-
-<h2 id="p2">שלב ב: וובלס והמודל שהתלמיד בונה (21.12.2026)</h2>
+<h2 id="p8">שלב ח: בדיקת המקורות ותיקונים (25.12.2026)</h2>
 
 <div class="entry tech">
-  <div class="when"><b>22:51</b>21.12.2026</div>
-  <div><h3>העברת השיחה לפרויקט <span class="badge b-tech">טכני</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>ביקשתי להעביר את השיחה לפרויקט "סוגיות בחינוך".</div>
-    <div class="row res"><span class="lbl">תוצאה</span>התברר שהשיחה כבר מחוברת לפרויקט, ושהמסמכים כבר שמורים בו.</div>
+  <div class="when"><b>17:23</b>25.12.2026</div>
+  <div><h3>קישור ליומן בעמוד הראשי <span class="badge b-tech">טכני</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי להוסיף ב-index.html קישור לקובץ היומן.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>שהיומן יהיה נגיש מהאתר.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>הכרטיס של היומן בעמוד הראשי וב-README עודכן לשם ולתיאור החדשים, והיומן המעודכן הועלה לאתר.</div>
   </div>
 </div>
 
 <div class="entry">
-  <div class="when"><b>22:52</b>21.12.2026</div>
-  <div><h3>סיכום המסמך של וובלס <span class="badge b-chat">תשובה</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>ביקשתי לסכם את "A Knowledge Base for Teachers on Teacher-Student Relationships".</div>
-    <div class="row idea"><span class="lbl">הרעיון</span>להבין לעומק את המודל המרכזי בתחום.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>קיבלתי סיכום של הפרק (Springer, 2017). הוא כולל את המודל עם הצירים של השפעה וקרבה, שאלון QTI ושמונת הפרופילים, ההבדל בין אינטראקציות ליחסים, הממצא שכפייה לא מגדילה את ההשפעה של המורה, והבדלים תרבותיים. התברר גם שהפרק לא משווה ישירות בין התפיסה העצמית של המורים לבין התפיסה של התלמידים.</div>
+  <div class="when"><b>17:22</b>25.12.2026</div>
+  <div><h3>יומן הפעולות עם AI <span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי מסמך לוג של הפעולות שבוצעו עם AI: לכל כניסה מועד, מה התבקש, מה הרעיון ומה קרה, כשהחדשים ראשונים.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>תיעוד שקוף של השימוש ב-AI, שאפשר לעקוב אחריו.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>היומן הקיים עודכן במקום ליצור יומן שני: הסדר התהפך, נוספו כל הבקשות של היום, והימים 22–25.12 הושלמו מהיסטוריית השינויים ב-GitHub.</div>
   </div>
 </div>
 
 <div class="entry">
-  <div class="when"><b>22:53</b>21.12.2026</div>
-  <div><h3>שמירת הסיכום כמסמך <span class="badge b-doc">מסמך</span></h3>
-    <div class="row res"><span class="lbl">תוצאה</span>נוצר המסמך <a href="wubbels-knowledge-base-summary.html">סיכום וובלס</a>, ונשמר בפרויקט.</div>
+  <div class="when"><b>17:20</b>25.12.2026</div>
+  <div><h3>בדיקת הקבצים שירדו וסיכום השינויים <span class="badge b-check">בדיקה</span><span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי לבדוק כמה מסמכים ירדו, להציג קישורים למה שחסר, ולרשום מה נמצא ומה השתנה.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>לדעת מה מצב המקורות ומה מצב העבודה.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>ירדו 12 מתוך 15 הקבצים הפתוחים. שלושת החדשים נקראו ישירות, והממצאים עליהם אושרו. לחוות הדעת נוסף יומן של השינויים בעבודה.</div>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="when"><b>17:14</b>25.12.2026</div>
+  <div><h3>להוריד כל מקור שמסתמכים עליו <span class="badge b-idea">רעיון</span><span class="badge b-tech">טכני</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>הזכרתי שצריך להוריד את המסמכים שמסתמכים עליהם.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>כל טענה בעבודה צריכה להיות ניתנת לבדיקה חוזרת מול המקור.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>סקריפט ההורדה עודכן עם ארבעה מקורות חדשים. למקורות שאינם פתוחים נרשמו קישורים להשגה דרך הספרייה.</div>
   </div>
 </div>
 
 <div class="entry key">
-  <div class="when"><b>22:55</b>21.12.2026</div>
-  <div><h3>איך התלמידים בונים מודל של המורה? <span class="badge b-idea">רעיון</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>שאלתי אם יש מקורות שמתארים איך תלמידים בונים מודל של המורה, ולפי אילו פרמטרים. נראה היה שכל הפרמטרים מגיעים מנקודת המבט של המורים, ולא בהכרח באותה צורה, כי התלמידים צעירים וחסרי ניסיון והמורים בעלי ניסיון חיים וידע תרבותי.</div>
-    <div class="row idea"><span class="lbl">הרעיון</span>המודל של התלמידים לא חייב להיות בנוי כמו המודל של המורים.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>מצאתי ששאלון QTI אמנם מודד את התפיסה של התלמידים, אבל לפי צירים שהחוקרים קבעו מראש. מקורות שבונים את הפרמטרים מהתלמידים עצמם: Beishuizen (2001), שבו תלמידי היסודי מדגישים יכולת ותלמידי התיכון מדגישים יחסים, ורביב ובר-טל (2003), שבו מורים רואים את עצמם כסמכות ידע יותר ממה שהתלמידים רואים אותם. נוספו גם הרג'ונן ומחקרים פיניים. בתשובה הסתייגתי: לתלמידים יש הרבה ניסיון של צפייה במורים (לורטי).</div>
-  </div>
-</div>
-
-<h2 id="p3">שלב ג: מאגר GitHub ואתר (21.12.2026)</h2>
-
-<div class="entry tech">
-  <div class="when"><b>23:07</b>21.12.2026</div>
-  <div><h3>שמירת הקבצים ב-GitHub <span class="badge b-tech">טכני</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>ביקשתי לשמור את הקבצים במאגר <code>oferactive/education_issues</code>.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>לא הייתה הרשאת כתיבה. קיבלתי את הקבצים להורדה.</div>
-  </div>
-</div>
-
-<div class="entry tech">
-  <div class="when"><b>23:07</b>21.12.2026</div>
-  <div><h3>קובץ README <span class="badge b-doc">מסמך</span></h3>
-    <div class="row res"><span class="lbl">תוצאה</span>נוצר <code>README.md</code> שמתאר את מטרת המאגר, את נושא העבודה ואת המסמכים.</div>
-  </div>
-</div>
-
-<div class="entry tech">
-  <div class="when"><b>23:09–23:19</b>21.12.2026</div>
-  <div><h3>הסדרת הרשאות <span class="badge b-tech">טכני</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>שאלתי איך נותנים הרשאת כתיבה, ואחר כך ביקשתי לנסות שוב כמה פעמים.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>קיבלתי הוראות להתקנת אפליקציית Claude ב-GitHub. התברר שהחשבון שמחובר ל-Claude הוא <code>ofernarkis10</code>, ולא <code>oferactive</code>. אחרי שהגישה הוסדרה, ארבעת הקבצים נדחפו למאגר.</div>
-  </div>
-</div>
-
-<div class="entry tech">
-  <div class="when"><b>23:20</b>21.12.2026</div>
-  <div><h3>מחיקת קובץ מיותר <span class="badge b-tech">טכני</span></h3>
-    <div class="row res"><span class="lbl">תוצאה</span>הקובץ <code>New Text Document.txt</code> נמחק מהמאגר.</div>
-  </div>
-</div>
-
-<div class="entry tech">
-  <div class="when"><b>23:22</b>21.12.2026</div>
-  <div><h3>קישור לאתר ב-github.io <span class="badge b-tech">טכני</span></h3>
-    <div class="row res"><span class="lbl">תוצאה</span>ב-README נוסף קישור ל-<a href="https://oferactive.github.io/education_issues/">oferactive.github.io/education_issues</a>, וקישורים לכל מסמך. קיבלתי הסבר איך להפעיל את GitHub Pages.</div>
-  </div>
-</div>
-
-<div class="entry tech">
-  <div class="when"><b>23:24</b>21.12.2026</div>
-  <div><h3>עמוד ראשי לאתר, וכלל עבודה <span class="badge b-tech">טכני</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>ביקשתי קובץ <code>index.html</code> עם תיאור וקישורים למסמכים, ושבכל פעם שנשמר מסמך הוא יתעדכן.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>נוצר <a href="index.html">העמוד הראשי</a>, ומאז כל מסמך חדש נוסף אליו ולקובץ ה-README.</div>
-  </div>
-</div>
-
-<h2 id="p4">שלב ד: טבלאות הפרמטרים וההשוואה (21.12.2026)</h2>
-
-<div class="entry">
-  <div class="when"><b>23:26</b>21.12.2026</div>
-  <div><h3>טבלת הפרמטרים של התלמידים <span class="badge b-doc">מסמך</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>ביקשתי טבלה של הפרמטרים שבהם השתמשו המחקרים כדי לבדוק איך תלמידים מעריכים מורים, עם שם הפרמטר, תיאור, משמעות ומחקרים.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>נוצר המסמך <a href="student-evaluation-parameters.html">לפי מה תלמידים מעריכים את המורים שלהם?</a>. יש בו 22 פרמטרים בחמש קבוצות, ולכל אחד מסומן אם הוא נבנה מהתלמידים או שהחוקרים הגדירו אותו.</div>
-  </div>
-</div>
-
-<div class="entry">
-  <div class="when"><b>23:35</b>21.12.2026</div>
-  <div><h3>טבלה מקבילה: הפרמטרים של המורים <span class="badge b-doc">מסמך</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>ביקשתי טבלה מקבילה, לפי המחקרים שבהם שאלו מורים איך נכון לעבוד עם תלמידים.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>נוצר המסמך <a href="teacher-perspective-parameters.html">הפרמטרים בעיני המורים</a>. יש בו 27 פרמטרים בשש קבוצות, ובסופו טבלת השוואה קצרה. נוסף מקור ישראלי: Arnon & Reichel (2007).</div>
-  </div>
-</div>
-
-<div class="entry">
-  <div class="when"><b>23:56</b>21.12.2026</div>
-  <div><h3>מסמך השוואה נפרד <span class="badge b-doc">מסמך</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>ביקשתי להוציא את ההשוואה בין מה שמדגישים המורים למה שמדגישים התלמידים למסמך נפרד.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>נוצר המסמך <a href="teachers-vs-students-comparison.html">מה מדגישים המורים ומה מדגישים התלמידים</a>. יש בו עשרה נושאים, ולכל אחד מסומן סוג ההבדל: הסכמה, פער או דגש שונה. התובנה המרכזית: יש פער בייחוס הסיבתי. המורים מסבירים פגיעה בסמכות בגורמים חיצוניים, והתלמידים מגיבים להתנהגות של המורה.</div>
-  </div>
-</div>
-
-<h2 id="p5">שלב ה: מושגים, מסקנה והצעה (22.12.2026)</h2>
-
-<div class="entry key">
-  <div class="when"><b>00:17</b>22.12.2026</div>
-  <div><h3>אותן מילים, מושגים אחרים <span class="badge b-idea">רעיון</span><span class="badge b-doc">מסמך</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>ביקשתי לבדוק דווקא את הפרמטרים שבהם נראה שיש הסכמה: מה מקור ההבדל בין המושגים של המורים לבין המושגים של התלמידים, והאם הרעיון שמגדיר כל מושג שונה.</div>
-    <div class="row idea"><span class="lbl">הרעיון</span>ייתכן שגם ההסכמה היא הסכמה על מילים בלבד.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>נוצר המסמך <a href="same-words-different-concepts.html">אותן מילים, מושגים אחרים</a>, שבוחן שישה מושגים: כבוד, סדר, קשר, השפעה, ידע והמורה האידיאלי. לפי Audley, כבוד אצל המורה הוא כבוד לתפקיד, ואצל התלמיד זה להיראות כאדם. לפי Miller (2000), כשיש בעיות משמעת המורים מאשימים את הבית, והתלמידים מאשימים מורים לא הוגנים. נמצאו שישה מקורות להבדל.</div>
+  <div class="when"><b>17:12</b>25.12.2026</div>
+  <div><h3>תיקון 2: איך תלמידים בונים את ההערכה שלהם <span class="badge b-idea">רעיון</span><span class="badge b-check">בדיקה</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי למצוא עוד מחקרים על הדרכים שבהן תלמידים בונים את ההערכה שלהם.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>ייתכן שהוגנות היא לא הדרך היחידה.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>נמצאו דרכים נוספות: סוג הכלל, סדר ועקביות, אמון, רושם ראשוני וערכים. השפעה של חברים נבדקה ולא נמצאה. התברר שהמחקרים סותרים את הטענה בסעיף 4.1 שלא ברור אם לתלמידים יש מושג של סדר. נוסח חלופי הוצע בחוות הדעת, ועדיין לא הוכנס לעבודה.</div>
   </div>
 </div>
 
 <div class="entry key">
-  <div class="when"><b>00:22</b>22.12.2026</div>
-  <div><h3>תוכנית מול מעשה: ניסוח המסקנה <span class="badge b-idea">רעיון</span><span class="badge b-doc">מסמך</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>ניסחתי את מקור ההבדל העיקרי. המורים מדברים במונחים של תוכנית או אידיאולוגיה שבנו מניסיון חיים מצטבר, והתלמידים מבססים את הראייה שלהם על המעשים בפועל. גם התוכנית של המורים נבנתה מאירועים, כך שהשורש משותף. המחקרים שואלים את המורים בעיקר על ציפיות, ואת התלמידים על דעתם. שאלתי אם מורים שיישאלו על ניסיון ספציפי יגיעו לתוצאות דומות לתלמידים.</div>
-    <div class="row idea"><span class="lbl">הרעיון</span>זו המסקנה המרכזית של העבודה, יחד עם ההשערה שחוויות משותפות יובילו לתשובות דומות.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>נוצר המסמך <a href="program-vs-practice.html">תוכנית מול מעשה</a>. נמצא מחקר על אירועים קריטיים (UAB), שבו גם כששני הצדדים דיווחו על אותם שבועות, כל צד דיווח על אירועים אחרים. ההשערה הוערכה כנכונה בחלקה. בנוסף תוקנה הצעה קודמת שלי לגבי "אסימטריית השחקן-צופה", בעקבות מטא-אנליזה של Malle (2006), והמסמך הקודם עודכן.</div>
+  <div class="when"><b>17:11</b>25.12.2026</div>
+  <div><h3>ביצוע תיקון 1 <span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי לבצע את ההתאמה הראשונה.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>להחליף הפניות שהמקור שלהן לא אומר את מה שמיוחס לו.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>ב<a href="final-paper.html">העבודה</a> נוספו Telli (2008) ו-Wubbels (1993): קטע בסעיף 3.3, שתי שורות בטבלה 1, שלוש הפניות בסעיף 4.1 ושני פריטים ברשימת הספרות.</div>
   </div>
 </div>
 
-<div class="entry key">
-  <div class="when"><b>00:26</b>22.12.2026</div>
-  <div><h3>הרעיון של נורמות משותפות <span class="badge b-idea">רעיון</span><span class="badge b-chat">תשובה</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>הצעתי לסכם נורמות עם התלמידים ולבדוק אותן באופן שוטף לפי מה שקורה בפועל. כך נוצרת מסגרת שבה גם התלמידים וגם המורים בוחנים את המעשים, ונבנה ניסיון משותף ומתועד במקום דעות מוקדמות של המורים.</div>
-    <div class="row idea"><span class="lbl">הרעיון</span>לבנות על המכנה המשותף הגלוי, כלומר על המעשים.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>קיבלתי תשובה בשיחה: מה כבר קיים ומה חדש בהצעה, איך היא עונה על שלוש בעיות שעלו בעבודה, ושלושה סיכונים: שיתוף מדומה, בדיקה של התלמידים בלבד, ומשפט על אנשים.</div>
-  </div>
-</div>
-
-<div class="entry">
-  <div class="when"><b>00:28</b>22.12.2026</div>
-  <div><h3>מסמך ההצעה <span class="badge b-doc">מסמך</span></h3>
-    <div class="row res"><span class="lbl">תוצאה</span>נוצר המסמך <a href="shared-norms-framework.html">נורמות משותפות שנבדקות במעשה</a>. הוא כולל את מחזור העבודה (ניסוח, תיעוד, בדיקה ועדכון), את הקשר לממצאים, את הסיכונים, ודוגמה לנורמות מנוסחות.</div>
+<div class="entry tech">
+  <div class="when"><b>17:10</b>25.12.2026</div>
+  <div><h3>שגיאה באתר Springer <span class="badge b-tech">טכני</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>דיווחתי ששני המסמכים החסרים מציגים שגיאה 503, ושאלתי אם יש מקור אחר להוריד אותם.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>ל-Wisniewski (2022) נמצאו חלופות: מאגר אוניברסיטת אוגסבורג ו-ResearchGate. ל-Trauernicht (2025) לא נמצא מאגר אחר.</div>
   </div>
 </div>
 
 <div class="entry">
-  <div class="when"><b>00:30</b>22.12.2026</div>
-  <div><h3>מסמך המסקנה ואיך הגעתי אליה <span class="badge b-doc">מסמך</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>ביקשתי מסמך שמתאר את המסקנה, וגם איך היא נוצרה מתוך החומר שנאסף.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>נוצר המסמך <a href="conclusion-and-its-path.html">המסקנה ואיך הגעתי אליה</a>, עם ציר זמן של שלבים. בגרסה הזו הרעיון על הנורמות הוצג בטעות כמסקנה.</div>
+  <div class="when"><b>17:09</b>25.12.2026</div>
+  <div><h3>בדיקה חוזרת של הקבצים <span class="badge b-check">בדיקה</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי לבדוק שוב את המסמכים ולרשום מה חסר.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>ירדו 9 קבצים. הפרק המלא של Wubbels (2017) נקרא ישירות, והממצאים עליו אושרו. במאמר של Audley התברר שהמשפט על "תלמיד טוב" הפוך מהמקור. נמצאה שגיאה בכותרת המשנה של ספר ברשימת הספרות.</div>
   </div>
 </div>
 
 <div class="entry key">
-  <div class="when"><b>00:34</b>22.12.2026</div>
-  <div><h3>ההנחה הסמויה במחקר <span class="badge b-idea">רעיון</span><span class="badge b-chat">תשובה</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>תיקנתי: לא בהכרח שואלים את המורים על ציפיות. המורים עונים לפי הציפיות שלהם, והמחקרים, שנבנים על ידי אנשים עם ניסיון בתחום, אוספים את המידע הקיים בלי לשים לב להנחת היסוד שבתהליך.</div>
-    <div class="row idea"><span class="lbl">הרעיון</span>ההנחה הסמויה נמצאת בתהליך המחקר עצמו.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>נמצאה תמיכה במקורות: ההבחנה של ארגיריס ושון בין תאוריה מוצהרת לתאוריה בשימוש, הצורך בתיעוד של המעשה, ושאלון QTI, שבו ב-66% מהמקרים התפיסה העצמית של המורה נמוכה מהאידיאל שלו. ההנחה הסמויה נוסחה בשלושה חלקים.</div>
+  <div class="when"><b>16:56</b>25.12.2026</div>
+  <div><h3>קריאה ישירה בששת הקבצים הראשונים <span class="badge b-check">בדיקה</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>מסרתי את מיקום התיקייה שבה נמצאים הקבצים שירדו.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>לאמת את הבדיקה מול הקבצים עצמם.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>ירדו 6 מתוך 11. הקריאה הישירה גילתה שתי טעויות של כלי הקריאה האוטומטי, לגבי Wubbels &amp; Levy (1989) ו-Raviv (2003), והן תוקנו. המסקנה: לא להסתפק בסיכום אוטומטי של מקור.</div>
+  </div>
+</div>
+
+<div class="entry tech">
+  <div class="when"><b>16:53</b>25.12.2026</div>
+  <div><h3>האם הקבצים ירדו? <span class="badge b-chat">תשובה</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>הרצתי את הסקריפט ושאלתי אם המסמכים ירדו.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>לא הייתה גישה לתיקייה, ולכן לא היה אפשר לדעת. קיבלתי הסבר איך לבדוק ואיך להריץ את הסקריפט אם Windows חוסם אותו.</div>
   </div>
 </div>
 
 <div class="entry">
-  <div class="when"><b>00:35</b>22.12.2026</div>
-  <div><h3>עדכון מסמך המסקנה <span class="badge b-doc">מסמך</span></h3>
-    <div class="row res"><span class="lbl">תוצאה</span>במסמך המסקנה נוסף שלב על ההנחה הסמויה, ועודכנו שרשרת הטיעון וההסתייגויות.</div>
+  <div class="when"><b>16:51</b>25.12.2026</div>
+  <div><h3>תיעוד בדיקת המקורות בעבודה <span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי לרשום בעבודה שבוצע תהליך עם AI של בדיקת המקורות ושל התאמת הפרפרזות לתוכן המקור.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>שקיפות לגבי השימוש ב-AI.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>סעיף 4.5 עודכן. הוא מתאר את הבדיקה ואת המגבלות שלה, ומציין שנמצאו אי-התאמות. משפט הסיום, שאומר שהן תוקנו, מסומן בצהוב עד שהתיקונים יושלמו.</div>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="when"><b>16:49</b>25.12.2026</div>
+  <div><h3>מקורות לתיקון 1, והורדת המקורות <span class="badge b-check">בדיקה</span><span class="badge b-tech">טכני</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי לבדוק אם יש מקורות שתומכים בטענה שבתיקון 1, ולהוריד כל מקור שנבדק.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>שהמקורות יהיו זמינים לבדיקה חוזרת בעתיד.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>נמצאו שישה מקורות מועמדים, ושניים מהם הומלצו. ההורדה מסביבת העבודה של הכלי הייתה חסומה, ולכן נכתב סקריפט שמוריד את הקבצים למחשב שלי.</div>
   </div>
 </div>
 
 <div class="entry key">
-  <div class="when"><b>00:39</b>22.12.2026</div>
-  <div><h3>הפרדה בין המסקנה לבין ההצעה <span class="badge b-idea">רעיון</span><span class="badge b-doc">מסמך</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>תיקנתי: המסקנה היא "תוכנית מניסיון מול מעשה בפועל". הרעיון על הנורמות הוא הצעה שנגזרת מהמסקנה, כדי לבנות משהו על המכנה המשותף הגלוי.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>שני מסמכים עודכנו. <a href="conclusion-and-its-path.html">המסקנה ואיך הגעתי אליה</a> נכתב מחדש סביב הניסוח שלי. <a href="shared-norms-framework.html">ההצעה</a> עודכנה עם סעיף "מאיפה ההצעה נובעת". בעמוד הראשי, המסקנה מופיעה לפני ההצעה.</div>
+  <div class="when"><b>16:35</b>25.12.2026</div>
+  <div><h3>חוות דעת: בדיקת המקורות של העבודה <span class="badge b-check">בדיקה</span><span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי לקרוא את העבודה, לבדוק את המקורות, לוודא שהם אומרים את מה שמיוחס להם, ולהכין מסמך חוות דעת.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>בדיקה ביקורתית של העבודה לפני ההגשה, כבסיס לבדיקות נוספות.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>נוצרה חוות הדעת. נבדקו 33 טענות: 15 נתמכו, 10 נתמכו חלקית, 5 לא נתמכו ו-3 לא אומתו. אחרי הקריאה בקבצים, טענה אחת עברה מ"לא אומתה" ל"לא נתמכת". הרקע התיאורטי נמצא מדויק ברובו, והבעיות מרוכזות בדיון.</div>
+  </div>
+</div>
+
+<h2 id="p7">שלב ז: כתיבת העבודה (22–25.12.2026)</h2>
+
+<div class="entry">
+  <div class="when"><b>15:27–16:30</b>25.12.2026</div>
+  <div><h3>הדיון, המסקנות וההצעה לפעולה <span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מקור הרישום</span>היסטוריית השינויים ב-GitHub. נוסח הבקשות לא נשמר ביומן.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>בעבודה הוחלף המונח "איתותים" ב"מסרים", והורחבה ההבחנה בין הוגנות לסדר. בסעיף 4.2 נוספה המסקנה שאת מושג הסדר צריך להקנות, ונוספה הנקודה העיוורת של המורה. סעיף 4.3 פוצל, ונוצר סעיף 4.4 עם ההצעה לנורמות. כל הטקסט הועבר לגופן 12.</div>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="when"><b>19:19–20:05</b>24.12.2026</div>
+  <div><h3>מבנה מחודש לעבודה <span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מקור הרישום</span>היסטוריית השינויים ב-GitHub. נוסח הבקשות לא נשמר ביומן.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>העבודה אורגנה מחדש: שאלה, תאוריה, השוואה, מסקנות ומחקר המשך. סעיף 3.5 הוסר. סעיף 1 נוסח מחדש סביב בדיקת האפקטיביות של המסרים.</div>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="when"><b>18:16–21:18</b>23.12.2026</div>
+  <div><h3>המניעים וטבלת ההשוואה <span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מקור הרישום</span>היסטוריית השינויים ב-GitHub. נוסח הבקשות לא נשמר ביומן.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>סעיף המניעים נכתב מחדש סביב הכניסה לסביבת עבודה חדשה ושני הסטים של הקודים. לדיון נוספה טבלת השוואה בין מורים לתלמידים. תוקן הניסוח: הוגנות היא מושג של שפיטה.</div>
+  </div>
+</div>
+
+<div class="entry key">
+  <div class="when"><b>09:11–10:45</b>23.12.2026</div>
+  <div><h3>הגרסה הראשונה של העבודה להגשה <span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מקור הרישום</span>היסטוריית השינויים ב-GitHub. נוסח הבקשות לא נשמר ביומן.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>נוצרה <a href="final-paper.html">העבודה</a>. הגדרת הבעיה נוסחה סביב הכיתה כמרחב עבודה משותף, דעות סומנו כדעות שלנו, והורחב הדיון על סדר מול הוגנות.</div>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="when"><b>11:28</b>22.12.2026</div>
+  <div><h3>שאלות להעמקה <span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מקור הרישום</span>היסטוריית השינויים ב-GitHub. נוסח הבקשות לא נשמר ביומן.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>נוצר המסמך <a href="deepening-questions.html">שאלות להעמקה</a>, מחוץ לעבודה.</div>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="when"><b>08:21–08:35</b>22.12.2026</div>
+  <div><h3>סיכום התהליך <span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מקור הרישום</span>היסטוריית השינויים ב-GitHub. נוסח הבקשות לא נשמר ביומן.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>נוצר <a href="process-summary.html">סיכום מילולי של התהליך</a>. אחר כך תוקנו בו נקודת המוצא, מבנה החקירה והרציונל.</div>
   </div>
 </div>
 
 <h2 id="p6">שלב ו: המסגרת: מהו בית ספר (22.12.2026)</h2>
 
-<div class="entry key">
-  <div class="when"><b>00:48</b>22.12.2026</div>
-  <div><h3>מה שחסר: מהו בית ספר <span class="badge b-idea">רעיון</span><span class="badge b-doc">מסמך</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>הצבעתי על כך שחסר דיון במסגרת עצמה: מהו בית ספר, למה הוא נועד, מהם היעדים שלו, ואיך מגדירים הצלחה של תלמיד ושל בית ספר. הדיון הזה הוא גם מדריך לקביעת נורמות, כי בית ספר הוא לא מגרש כדורגל ולא פרלמנט.</div>
-    <div class="row idea"><span class="lbl">הרעיון</span>הנורמות צריכות להיגזר ממטרות בית הספר.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>נוצר המסמך <a href="what-is-a-school.html">מהו בית ספר?</a>. הוא כולל את ארנדט, לם וביסטה, את חוק חינוך ממלכתי, הגדרות של הצלחה (כולל המיצ"ב וה-OECD), טבלה של מגרש כדורגל, פרלמנט ובית ספר, ומדריך עם שלוש שכבות ושבעה מבחנים לנורמה.</div>
+<div class="entry">
+  <div class="when"><b>00:58</b>22.12.2026</div>
+  <div><h3>יומן השיחה <span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי מסמך שמתאר את הדרך שנעשתה, כיומן של השיחה: לכל מה שנאמר המועד, תקציר, הרעיון והתוצאה. המסמך צריך להופיע ראשון ברשימת המסמכים.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>המסמך הזה. הוא מופיע ראשון ב<a href="index.html">עמוד הראשי</a> וב-README.</div>
   </div>
 </div>
 
 <div class="entry">
   <div class="when"><b>00:49</b>22.12.2026</div>
   <div><h3>ניסיונות להגיע להסכמה על מטרות בית הספר <span class="badge b-doc">מסמך</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>ביקשתי לאסוף מידע על ניסיונות לחקור מהו בית ספר ומהן מטרותיו, ולהגיע להסכמה רחבה עליהן.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>נוצר המסמך <a href="defining-school-purposes-consensus.html">ניסיונות להגדיר את מטרות בית הספר</a>. בעולם: דלור, אונסק"ו 2021, ה-OECD וסקוטלנד. בישראל: החוק, "להיות אזרחים", ועדת דוברת ו"דמות הבוגר". בנוסף המחקר של גודלד. הלקח: קל להסכים על עקרונות וקשה להסכים על הדרך, ולתהליך עצמו יש ערך.</div>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי לאסוף מידע על ניסיונות לחקור מהו בית ספר ומהן מטרותיו, ולהגיע להסכמה רחבה עליהן.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>נוצר המסמך <a href="defining-school-purposes-consensus.html">ניסיונות להגדיר את מטרות בית הספר</a>. בעולם: דלור, אונסק"ו 2021, ה-OECD וסקוטלנד. בישראל: החוק, "להיות אזרחים", ועדת דוברת ו"דמות הבוגר". בנוסף המחקר של גודלד. הלקח: קל להסכים על עקרונות וקשה להסכים על הדרך, ולתהליך עצמו יש ערך.</div>
+  </div>
+</div>
+
+<div class="entry key">
+  <div class="when"><b>00:48</b>22.12.2026</div>
+  <div><h3>מה שחסר: מהו בית ספר <span class="badge b-idea">רעיון</span><span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>הצבעתי על כך שחסר דיון במסגרת עצמה: מהו בית ספר, למה הוא נועד, מהם היעדים שלו, ואיך מגדירים הצלחה של תלמיד ושל בית ספר. הדיון הזה הוא גם מדריך לקביעת נורמות, כי בית ספר הוא לא מגרש כדורגל ולא פרלמנט.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>הנורמות צריכות להיגזר ממטרות בית הספר.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>נוצר המסמך <a href="what-is-a-school.html">מהו בית ספר?</a>. הוא כולל את ארנדט, לם וביסטה, את חוק חינוך ממלכתי, הגדרות של הצלחה (כולל המיצ"ב וה-OECD), טבלה של מגרש כדורגל, פרלמנט ובית ספר, ומדריך עם שלוש שכבות ושבעה מבחנים לנורמה.</div>
+  </div>
+</div>
+
+<h2 id="p5">שלב ה: מושגים, מסקנה והצעה (22.12.2026)</h2>
+
+<div class="entry key">
+  <div class="when"><b>00:39</b>22.12.2026</div>
+  <div><h3>הפרדה בין המסקנה לבין ההצעה <span class="badge b-idea">רעיון</span><span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>תיקנתי: המסקנה היא "תוכנית מניסיון מול מעשה בפועל". הרעיון על הנורמות הוא הצעה שנגזרת מהמסקנה, כדי לבנות משהו על המכנה המשותף הגלוי.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>שני מסמכים עודכנו. <a href="conclusion-and-its-path.html">המסקנה ואיך הגעתי אליה</a> נכתב מחדש סביב הניסוח שלי. <a href="shared-norms-framework.html">ההצעה</a> עודכנה עם סעיף "מאיפה ההצעה נובעת". בעמוד הראשי, המסקנה מופיעה לפני ההצעה.</div>
   </div>
 </div>
 
 <div class="entry">
-  <div class="when"><b>00:58</b>22.12.2026</div>
-  <div><h3>יומן השיחה <span class="badge b-doc">מסמך</span></h3>
-    <div class="row"><span class="lbl">תקציר</span>ביקשתי מסמך שמתאר את הדרך שנעשתה, כיומן של השיחה: לכל מה שנאמר המועד, תקציר, הרעיון והתוצאה. המסמך צריך להופיע ראשון ברשימת המסמכים.</div>
-    <div class="row res"><span class="lbl">תוצאה</span>המסמך הזה. הוא מופיע ראשון ב<a href="index.html">עמוד הראשי</a> וב-README.</div>
+  <div class="when"><b>00:35</b>22.12.2026</div>
+  <div><h3>עדכון מסמך המסקנה <span class="badge b-doc">מסמך</span></h3>
+    <div class="row res"><span class="lbl">מה קרה</span>במסמך המסקנה נוסף שלב על ההנחה הסמויה, ועודכנו שרשרת הטיעון וההסתייגויות.</div>
   </div>
 </div>
 
-<footer>יומן השיחה לעבודה המסכמת בקורס "סוגיות בחינוך". כל הקישורים מובילים למסמכים באתר. · <a href="index.html">חזרה לעמוד הראשי</a></footer>
+<div class="entry key">
+  <div class="when"><b>00:34</b>22.12.2026</div>
+  <div><h3>ההנחה הסמויה במחקר <span class="badge b-idea">רעיון</span><span class="badge b-chat">תשובה</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>תיקנתי: לא בהכרח שואלים את המורים על ציפיות. המורים עונים לפי הציפיות שלהם, והמחקרים, שנבנים על ידי אנשים עם ניסיון בתחום, אוספים את המידע הקיים בלי לשים לב להנחת היסוד שבתהליך.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>ההנחה הסמויה נמצאת בתהליך המחקר עצמו.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>נמצאה תמיכה במקורות: ההבחנה של ארגיריס ושון בין תאוריה מוצהרת לתאוריה בשימוש, הצורך בתיעוד של המעשה, ושאלון QTI, שבו ב-66% מהמקרים התפיסה העצמית של המורה נמוכה מהאידיאל שלו. ההנחה הסמויה נוסחה בשלושה חלקים.</div>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="when"><b>00:30</b>22.12.2026</div>
+  <div><h3>מסמך המסקנה ואיך הגעתי אליה <span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי מסמך שמתאר את המסקנה, וגם איך היא נוצרה מתוך החומר שנאסף.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>נוצר המסמך <a href="conclusion-and-its-path.html">המסקנה ואיך הגעתי אליה</a>, עם ציר זמן של שלבים. בגרסה הזו הרעיון על הנורמות הוצג בטעות כמסקנה.</div>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="when"><b>00:28</b>22.12.2026</div>
+  <div><h3>מסמך ההצעה <span class="badge b-doc">מסמך</span></h3>
+    <div class="row res"><span class="lbl">מה קרה</span>נוצר המסמך <a href="shared-norms-framework.html">נורמות משותפות שנבדקות במעשה</a>. הוא כולל את מחזור העבודה (ניסוח, תיעוד, בדיקה ועדכון), את הקשר לממצאים, את הסיכונים, ודוגמה לנורמות מנוסחות.</div>
+  </div>
+</div>
+
+<div class="entry key">
+  <div class="when"><b>00:26</b>22.12.2026</div>
+  <div><h3>הרעיון של נורמות משותפות <span class="badge b-idea">רעיון</span><span class="badge b-chat">תשובה</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>הצעתי לסכם נורמות עם התלמידים ולבדוק אותן באופן שוטף לפי מה שקורה בפועל. כך נוצרת מסגרת שבה גם התלמידים וגם המורים בוחנים את המעשים, ונבנה ניסיון משותף ומתועד במקום דעות מוקדמות של המורים.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>לבנות על המכנה המשותף הגלוי, כלומר על המעשים.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>קיבלתי תשובה בשיחה: מה כבר קיים ומה חדש בהצעה, איך היא עונה על שלוש בעיות שעלו בעבודה, ושלושה סיכונים: שיתוף מדומה, בדיקה של התלמידים בלבד, ומשפט על אנשים.</div>
+  </div>
+</div>
+
+<div class="entry key">
+  <div class="when"><b>00:22</b>22.12.2026</div>
+  <div><h3>תוכנית מול מעשה: ניסוח המסקנה <span class="badge b-idea">רעיון</span><span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ניסחתי את מקור ההבדל העיקרי. המורים מדברים במונחים של תוכנית או אידיאולוגיה שבנו מניסיון חיים מצטבר, והתלמידים מבססים את הראייה שלהם על המעשים בפועל. גם התוכנית של המורים נבנתה מאירועים, כך שהשורש משותף. המחקרים שואלים את המורים בעיקר על ציפיות, ואת התלמידים על דעתם. שאלתי אם מורים שיישאלו על ניסיון ספציפי יגיעו לתוצאות דומות לתלמידים.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>זו המסקנה המרכזית של העבודה, יחד עם ההשערה שחוויות משותפות יובילו לתשובות דומות.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>נוצר המסמך <a href="program-vs-practice.html">תוכנית מול מעשה</a>. נמצא מחקר על אירועים קריטיים (UAB), שבו גם כששני הצדדים דיווחו על אותם שבועות, כל צד דיווח על אירועים אחרים. ההשערה הוערכה כנכונה בחלקה. בנוסף תוקנה הצעה קודמת שלי לגבי "אסימטריית השחקן-צופה", בעקבות מטא-אנליזה של Malle (2006), והמסמך הקודם עודכן.</div>
+  </div>
+</div>
+
+<div class="entry key">
+  <div class="when"><b>00:17</b>22.12.2026</div>
+  <div><h3>אותן מילים, מושגים אחרים <span class="badge b-idea">רעיון</span><span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי לבדוק דווקא את הפרמטרים שבהם נראה שיש הסכמה: מה מקור ההבדל בין המושגים של המורים לבין המושגים של התלמידים, והאם הרעיון שמגדיר כל מושג שונה.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>ייתכן שגם ההסכמה היא הסכמה על מילים בלבד.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>נוצר המסמך <a href="same-words-different-concepts.html">אותן מילים, מושגים אחרים</a>, שבוחן שישה מושגים: כבוד, סדר, קשר, השפעה, ידע והמורה האידיאלי. לפי Audley, כבוד אצל המורה הוא כבוד לתפקיד, ואצל התלמיד זה להיראות כאדם. לפי Miller (2000), כשיש בעיות משמעת המורים מאשימים את הבית, והתלמידים מאשימים מורים לא הוגנים. נמצאו שישה מקורות להבדל.</div>
+  </div>
+</div>
+
+<h2 id="p4">שלב ד: טבלאות הפרמטרים וההשוואה (21.12.2026)</h2>
+
+<div class="entry">
+  <div class="when"><b>23:56</b>21.12.2026</div>
+  <div><h3>מסמך השוואה נפרד <span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי להוציא את ההשוואה בין מה שמדגישים המורים למה שמדגישים התלמידים למסמך נפרד.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>נוצר המסמך <a href="teachers-vs-students-comparison.html">מה מדגישים המורים ומה מדגישים התלמידים</a>. יש בו עשרה נושאים, ולכל אחד מסומן סוג ההבדל: הסכמה, פער או דגש שונה. התובנה המרכזית: יש פער בייחוס הסיבתי. המורים מסבירים פגיעה בסמכות בגורמים חיצוניים, והתלמידים מגיבים להתנהגות של המורה.</div>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="when"><b>23:35</b>21.12.2026</div>
+  <div><h3>טבלה מקבילה: הפרמטרים של המורים <span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי טבלה מקבילה, לפי המחקרים שבהם שאלו מורים איך נכון לעבוד עם תלמידים.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>נוצר המסמך <a href="teacher-perspective-parameters.html">הפרמטרים בעיני המורים</a>. יש בו 27 פרמטרים בשש קבוצות, ובסופו טבלת השוואה קצרה. נוסף מקור ישראלי: Arnon & Reichel (2007).</div>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="when"><b>23:26</b>21.12.2026</div>
+  <div><h3>טבלת הפרמטרים של התלמידים <span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי טבלה של הפרמטרים שבהם השתמשו המחקרים כדי לבדוק איך תלמידים מעריכים מורים, עם שם הפרמטר, תיאור, משמעות ומחקרים.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>נוצר המסמך <a href="student-evaluation-parameters.html">לפי מה תלמידים מעריכים את המורים שלהם?</a>. יש בו 22 פרמטרים בחמש קבוצות, ולכל אחד מסומן אם הוא נבנה מהתלמידים או שהחוקרים הגדירו אותו.</div>
+  </div>
+</div>
+
+<h2 id="p3">שלב ג: מאגר GitHub ואתר (21.12.2026)</h2>
+
+<div class="entry tech">
+  <div class="when"><b>23:24</b>21.12.2026</div>
+  <div><h3>עמוד ראשי לאתר, וכלל עבודה <span class="badge b-tech">טכני</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי קובץ <code>index.html</code> עם תיאור וקישורים למסמכים, ושבכל פעם שנשמר מסמך הוא יתעדכן.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>נוצר <a href="index.html">העמוד הראשי</a>, ומאז כל מסמך חדש נוסף אליו ולקובץ ה-README.</div>
+  </div>
+</div>
+
+<div class="entry tech">
+  <div class="when"><b>23:22</b>21.12.2026</div>
+  <div><h3>קישור לאתר ב-github.io <span class="badge b-tech">טכני</span></h3>
+    <div class="row res"><span class="lbl">מה קרה</span>ב-README נוסף קישור ל-<a href="https://oferactive.github.io/education_issues/">oferactive.github.io/education_issues</a>, וקישורים לכל מסמך. קיבלתי הסבר איך להפעיל את GitHub Pages.</div>
+  </div>
+</div>
+
+<div class="entry tech">
+  <div class="when"><b>23:20</b>21.12.2026</div>
+  <div><h3>מחיקת קובץ מיותר <span class="badge b-tech">טכני</span></h3>
+    <div class="row res"><span class="lbl">מה קרה</span>הקובץ <code>New Text Document.txt</code> נמחק מהמאגר.</div>
+  </div>
+</div>
+
+<div class="entry tech">
+  <div class="when"><b>23:09–23:19</b>21.12.2026</div>
+  <div><h3>הסדרת הרשאות <span class="badge b-tech">טכני</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>שאלתי איך נותנים הרשאת כתיבה, ואחר כך ביקשתי לנסות שוב כמה פעמים.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>קיבלתי הוראות להתקנת אפליקציית Claude ב-GitHub. התברר שהחשבון שמחובר ל-Claude הוא <code>ofernarkis10</code>, ולא <code>oferactive</code>. אחרי שהגישה הוסדרה, ארבעת הקבצים נדחפו למאגר.</div>
+  </div>
+</div>
+
+<div class="entry tech">
+  <div class="when"><b>23:07</b>21.12.2026</div>
+  <div><h3>קובץ README <span class="badge b-doc">מסמך</span></h3>
+    <div class="row res"><span class="lbl">מה קרה</span>נוצר <code>README.md</code> שמתאר את מטרת המאגר, את נושא העבודה ואת המסמכים.</div>
+  </div>
+</div>
+
+<div class="entry tech">
+  <div class="when"><b>23:07</b>21.12.2026</div>
+  <div><h3>שמירת הקבצים ב-GitHub <span class="badge b-tech">טכני</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי לשמור את הקבצים במאגר <code>oferactive/education_issues</code>.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>לא הייתה הרשאת כתיבה. קיבלתי את הקבצים להורדה.</div>
+  </div>
+</div>
+
+<h2 id="p2">שלב ב: וובלס והמודל שהתלמיד בונה (21.12.2026)</h2>
+
+<div class="entry key">
+  <div class="when"><b>22:55</b>21.12.2026</div>
+  <div><h3>איך התלמידים בונים מודל של המורה? <span class="badge b-idea">רעיון</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>שאלתי אם יש מקורות שמתארים איך תלמידים בונים מודל של המורה, ולפי אילו פרמטרים. נראה היה שכל הפרמטרים מגיעים מנקודת המבט של המורים, ולא בהכרח באותה צורה, כי התלמידים צעירים וחסרי ניסיון והמורים בעלי ניסיון חיים וידע תרבותי.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>המודל של התלמידים לא חייב להיות בנוי כמו המודל של המורים.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>מצאתי ששאלון QTI אמנם מודד את התפיסה של התלמידים, אבל לפי צירים שהחוקרים קבעו מראש. מקורות שבונים את הפרמטרים מהתלמידים עצמם: Beishuizen (2001), שבו תלמידי היסודי מדגישים יכולת ותלמידי התיכון מדגישים יחסים, ורביב ובר-טל (2003), שבו מורים רואים את עצמם כסמכות ידע יותר ממה שהתלמידים רואים אותם. נוספו גם הרג'ונן ומחקרים פיניים. בתשובה הסתייגתי: לתלמידים יש הרבה ניסיון של צפייה במורים (לורטי).</div>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="when"><b>22:53</b>21.12.2026</div>
+  <div><h3>שמירת הסיכום כמסמך <span class="badge b-doc">מסמך</span></h3>
+    <div class="row res"><span class="lbl">מה קרה</span>נוצר המסמך <a href="wubbels-knowledge-base-summary.html">סיכום וובלס</a>, ונשמר בפרויקט.</div>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="when"><b>22:52</b>21.12.2026</div>
+  <div><h3>סיכום המסמך של וובלס <span class="badge b-chat">תשובה</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי לסכם את "A Knowledge Base for Teachers on Teacher-Student Relationships".</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>להבין לעומק את המודל המרכזי בתחום.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>קיבלתי סיכום של הפרק (Springer, 2017). הוא כולל את המודל עם הצירים של השפעה וקרבה, שאלון QTI ושמונת הפרופילים, ההבדל בין אינטראקציות ליחסים, הממצא שכפייה לא מגדילה את ההשפעה של המורה, והבדלים תרבותיים. התברר גם שהפרק לא משווה ישירות בין התפיסה העצמית של המורים לבין התפיסה של התלמידים.</div>
+  </div>
+</div>
+
+<div class="entry tech">
+  <div class="when"><b>22:51</b>21.12.2026</div>
+  <div><h3>העברת השיחה לפרויקט <span class="badge b-tech">טכני</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי להעביר את השיחה לפרויקט "סוגיות בחינוך".</div>
+    <div class="row res"><span class="lbl">מה קרה</span>התברר שהשיחה כבר מחוברת לפרויקט, ושהמסמכים כבר שמורים בו.</div>
+  </div>
+</div>
+
+<h2 id="p1">שלב א: מקורות ומרות (16.11.2026)</h2>
+
+<div class="entry">
+  <div class="when"><b>19:57</b>16.11.2026</div>
+  <div><h3>שני מסמכים: קודם המקורות, אחר כך המרות <span class="badge b-doc">מסמך</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי קודם מסמך עם המידע שנמצא, ואחריו מסמך נפרד על המרות.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>להפריד בין סקירה כללית לבין העמקה בנושא שבחרתי.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>נוצרו שני מסמכים. <a href="teacher-student-literature.html">סקירת המקורות</a>. <a href="teacher-authority-perceptions.html">מרות המורה בעיני המורה ובעיני התלמיד</a>, שכולל את פייס והמינגס, הרג'ונן, שאלון QTI, הופסטדה וההקשר הישראלי. שניהם נשמרו בפרויקט.</div>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="when"><b>19:56</b>16.11.2026</div>
+  <div><h3>בקשה למסמך על המרות <span class="badge b-idea">רעיון</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי מסמך שאפשר לשתף, שמתמקד בשאלה איך מורים תופסים את עצמם ואת המרות שלהם, לעומת האופן שבו התלמידים רואים את המרות הזו.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>ההשערה שלי: יש הבדלים רבים בין שני הצדדים, והם נובעים מציפיות ומתרבות.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>החיפוש התחיל, ועצרתי אותו כדי לשנות את סדר העבודה.</div>
+  </div>
+</div>
+
+<div class="entry">
+  <div class="when"><b>19:53</b>16.11.2026</div>
+  <div><h3>חיפוש המקורות המרכזיים <span class="badge b-chat">תשובה</span></h3>
+    <div class="row"><span class="lbl">מה התבקש</span>ביקשתי למצוא את הפרסומים והטקסטים העיקריים בנושא "יחסי הגומלין בין מורה לתלמיד" לעבודה המסכמת בקורס.</div>
+    <div class="row idea"><span class="lbl">הרעיון</span>לבנות בסיס ספרותי לעבודה לפני שבוחרים מיקוד.</div>
+    <div class="row res"><span class="lbl">מה קרה</span>קיבלתי בשיחה רשימת מקורות בשלוש קבוצות. בסיס פילוסופי: בובר, נודינגס, קורצ'אק, רוג'רס ופריירה. מחקר אמפירי: Roorda, Cornelius-White, וובלס ופיאנטה. מקורות ישראליים: עומר, אביעזר וזיו, נוטוב, המגזר הבדואי ו-TALIS. בנוסף, הצעה למבנה העבודה.</div>
+  </div>
+</div>
+
+<footer>יומן הפעולות עם AI לעבודה המסכמת בקורס "סוגיות בחינוך". כל הקישורים מובילים למסמכים באתר. · <a href="index.html">חזרה לעמוד הראשי</a></footer>
 </div>
 </body>
 </html>
