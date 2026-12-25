@@ -28,7 +28,8 @@
 |------|-------|
 | [`final-paper.html`](https://oferactive.github.io/education_issues/final-paper.html) | **העבודה להגשה**, לפי הנחיות הקורס |
 | [`conversation-log.html`](https://oferactive.github.io/education_issues/conversation-log.html) | יומן הפעולות עם AI, מהחדש לישן: לכל כניסה מועד, מה התבקש, הרעיון ומה קרה |
-| [`source-review.html`](https://oferactive.github.io/education_issues/source-review.html) | חוות דעת על העבודה: בדיקת הטענות מול המקורות, תיקונים מוצעים ומה בוצע |
+| [`source-review.html`](https://oferactive.github.io/education_issues/source-review.html) | חוות דעת על העבודה, גרסה 2: בדיקה חוזרת של הטענות מול המקורות, אחרי התיקונים |
+| [`source-review-v1.html`](https://oferactive.github.io/education_issues/source-review-v1.html) | חוות דעת על העבודה, גרסה 1 (ארכיון): הבדיקה הראשונה |
 | [`process-summary.html`](https://oferactive.github.io/education_issues/process-summary.html) | סיכום מילולי של התהליך: החשיבה, הניסיונות, המסקנה וההצעה |
 | [`teacher-student-literature.html`](https://oferactive.github.io/education_issues/teacher-student-literature.html) | סקירה של המקורות המרכזיים על יחסי מורה-תלמיד: בסיס פילוסופי (בובר, נודינגס), מחקר אמפירי (Roorda, Cornelius-White, וובלס) ומקורות ישראליים (עומר, נוטוב, TALIS) |
 | [`teacher-authority-perceptions.html`](https://oferactive.github.io/education_issues/teacher-authority-perceptions.html) | מסמך העמקה על המרות: מסגרת מושגית, נקודת המבט של המורה מול זו של התלמיד, ממצאים על הפער, והסבר שלו דרך ציפיות ותרבות (הופסטדה וההקשר הישראלי) |
