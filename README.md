@@ -26,7 +26,8 @@
 
 | קובץ | תיאור |
 |------|-------|
-| [`final-paper.html`](https://oferactive.github.io/education_issues/final-paper.html) | **העבודה להגשה**, לפי הנחיות הקורס |
+| [`final-paper.html`](https://oferactive.github.io/education_issues/final-paper.html) | **העבודה להגשה**, לפי הנחיות הקורס (גרסה 2, מקוצרת, בלי טבלה) |
+| [`final-paper-v1.html`](https://oferactive.github.io/education_issues/final-paper-v1.html) | העבודה להגשה, גרסה 1 (ארכיון): הנוסח המלא עם טבלה 1 |
 | [`conversation-log.html`](https://oferactive.github.io/education_issues/conversation-log.html) | יומן הפעולות עם AI, מהחדש לישן: לכל כניסה מועד, מה התבקש, הרעיון ומה קרה |
 | [`source-review.html`](https://oferactive.github.io/education_issues/source-review.html) | חוות דעת על העבודה, גרסה 2: בדיקה חוזרת של הטענות מול המקורות, אחרי התיקונים |
 | [`source-review-v1.html`](https://oferactive.github.io/education_issues/source-review-v1.html) | חוות דעת על העבודה, גרסה 1 (ארכיון): הבדיקה הראשונה |
