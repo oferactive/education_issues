@@ -26,7 +26,7 @@
 
 | קובץ | תיאור |
 |------|-------|
-| [`final-paper.html`](https://oferactive.github.io/education_issues/final-paper.html) | **העבודה להגשה**, לפי הנחיות הקורס (גרסה 2, מקוצרת, בלי טבלה) |
+| [`final-paper.html`](https://oferactive.github.io/education_issues/final-paper.html) | **העבודה להגשה**, לפי הנחיות הקורס (גרסה 2, מקוצרת, בלי טבלה, עם סימוכים ממחקרים ישראליים) |
 | [`final-paper-v1.html`](https://oferactive.github.io/education_issues/final-paper-v1.html) | העבודה להגשה, גרסה 1 (ארכיון): הנוסח המלא עם טבלה 1 |
 | [`paper-ideas-flow.html`](https://oferactive.github.io/education_issues/paper-ideas-flow.html) | תרשים זרימה: מהבעיה, דרך המקורות וההשוואה, אל המסקנות וההצעות |
 | [`paper-sources-map.html`](https://oferactive.github.io/education_issues/paper-sources-map.html) | תרשים: הרעיונות בעבודה לפי סעיף, והמקורות שתורמים לכל רעיון |
