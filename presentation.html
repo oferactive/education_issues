@@ -20,13 +20,15 @@ p{margin:0 0 .6em;line-height:1.5}
 ul{margin:0;padding:0 1.1em 0 0;line-height:1.5}
 li{margin:0 0 .45em}
 .muted{color:var(--muted)}
+ul.big{font-size:1.25em;line-height:1.45}
+ul.big li{margin:0 0 .55em}
 .fill{background:#fff3c4;padding:0 .25em;border-radius:3px}
-.cols{display:grid;grid-template-columns:1fr 1fr;gap:1.2em;flex:1}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:1.2em;align-items:start}
 .cols3{display:grid;grid-template-columns:repeat(3,1fr);gap:1em}
 .card{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:.9em 1em;border-top:.35em solid var(--accent)}
 .card.t{border-top-color:var(--teach)} .card.s{border-top-color:var(--stud)} .card.b{border-top-color:var(--both)}
 .card h3{margin:0 0 .4em;font-size:1.05em}
-.card p,.card li{font-size:.92em}
+.card p,.card li{font-size:1em}
 .quote{background:var(--card);border-right:.3em solid var(--accent);padding:.7em 1em;border-radius:6px;margin:.4em 0 .9em;font-size:1.05em}
 .title-slide{justify-content:center}
 .title-slide h1{font-size:2.6em}
@@ -69,21 +71,18 @@ li{margin:0 0 .45em}
   <p class="kicker">נקודת המוצא</p>
   <h2>למה עשינו את העבודה</h2>
   <div class="cols">
-    <div>
+    <ul class="big">
+      <li>מורים חדשים, סביבת עבודה חדשה</li>
+      <li>שני סטים של קודים: מורים ותלמידים</li>
+      <li>האם המסרים שלנו עוברים?</li>
+    </ul>
+    <div class="card">
+      <h3>כמו איש מכירות לפני פגישה</h3>
       <ul>
-        <li>אנחנו מתחילים לעבוד כמורים, בסביבת עבודה חדשה. צריך להכיר את הקודים המקובלים במקום.</li>
-        <li>בבית הספר יש שני סטים של קודים: של המורים ושל התלמידים.</li>
-        <li>מורה מגיע עם הסט של המורים, וממנו הוא מביא באופן טבעי את המסרים שלו.</li>
-        <li><strong>השאלה:</strong> האם המסרים האלה באמת עוברים, והאם המורה מקבל מהתלמידים את מה שהוא מבקש?</li>
+        <li>מי הלקוחות?</li>
+        <li>מה מאפיין אותם?</li>
+        <li>איך הם מחליטים?</li>
       </ul>
-    </div>
-    <div>
-      <div class="card">
-        <h3>כמו איש מכירות לפני פגישה</h3>
-        <p>לפני פגישה עם לקוחות נאסף מודיעין עסקי: מי הלקוחות, מה מאפיין אותם ואיך הם מקבלים החלטות.</p>
-        <p>גם מורים באים, במובן מסוים, לשכנע את התלמידים ללמוד.</p>
-        <p><strong>המטרה:</strong> לאסוף מודיעין כזה על התלמידים: איך הם מחליטים אם לקבל את המסר של המורה.</p>
-      </div>
     </div>
   </div>
   <span class="num">2</span>
@@ -92,16 +91,16 @@ li{margin:0 0 .45em}
 <!-- 3. הרעיון שנבחר -->
 <section class="slide">
   <p class="kicker">הרעיון שנבחר</p>
-  <h2>להציב את שני הצדדים זה מול זה</h2>
-  <div class="quote">מסרים הם קודים. מסר עובר רק כשיש מכנה משותף בין יוצר המסר למקבל המסר, ולדעתנו הם באים משתי תרבויות שונות: מבוגרים ותלמידים.</div>
+  <h2>מסרים הם קודים: שתי תרבויות</h2>
   <div class="flow">
-    <div class="card t"><h3>הצד של המורים</h3><p>באילו מסרים מורים משתמשים כדי לשמור על משמעת ולהראות שהם מורים טובים?</p></div>
+    <div class="card t"><h3>מורים</h3><p>באילו מסרים הם משתמשים?</p></div>
     <div class="arrow">⟷</div>
-    <div class="card s"><h3>הצד של התלמידים</h3><p>אילו מסרים התלמידים מבינים, ואיך הם מחליטים איזה מסר טוב ואיזה לא?</p></div>
+    <div class="card s"><h3>תלמידים</h3><p>איך הם מחליטים אם לקבל מסר?</p></div>
   </div>
-  <ul>
-    <li>בחרנו בתחום של "מורה טוב", סמכות ומשמעת, כי יש עליו מחקר רב משני הצדדים.</li>
-    <li>בלי הנחת יסוד לגבי התשובה: קודם לאסוף את מה שקיים במחקר על כל צד, ואחר כך להשוות.</li>
+  <ul class="big">
+    <li>תחום: מורה טוב, סמכות ומשמעת</li>
+    <li>מקור: מחקר קיים משני הצדדים</li>
+    <li>בלי הנחת יסוד מוקדמת</li>
   </ul>
   <span class="num">3</span>
 </section>
@@ -111,10 +110,10 @@ li{margin:0 0 .45em}
   <p class="kicker">מקור 1 מתוך 4</p>
   <h2><span class="fill">[שם המקור ושנה]</span><span class="side t">מורים / תלמידים</span></h2>
   <div class="src-grid">
-    <div class="k">מה נבדק</div><div class="v"><span class="fill">[נושא המחקר]</span></div>
-    <div class="k">מי נבדק</div><div class="v"><span class="fill">[נבדקים, מספר, מדינה]</span></div>
-    <div class="k">מה נמצא</div><div class="v"><span class="fill">[הממצא המרכזי]</span></div>
-    <div class="k">הקשר לעבודה</div><div class="v"><span class="fill">[באיזו טענה הוא תומך]</span></div>
+    <div class="k">מה נבדק</div><div class="v"><span class="fill">[נושא]</span></div>
+    <div class="k">מי נבדק</div><div class="v"><span class="fill">[מספר, מדינה]</span></div>
+    <div class="k">מה נמצא</div><div class="v"><span class="fill">[ממצא]</span></div>
+    <div class="k">הקשר לעבודה</div><div class="v"><span class="fill">[טענה]</span></div>
   </div>
   <span class="num">4</span>
 </section>
@@ -123,10 +122,10 @@ li{margin:0 0 .45em}
   <p class="kicker">מקור 2 מתוך 4</p>
   <h2><span class="fill">[שם המקור ושנה]</span><span class="side t">מורים / תלמידים</span></h2>
   <div class="src-grid">
-    <div class="k">מה נבדק</div><div class="v"><span class="fill">[נושא המחקר]</span></div>
-    <div class="k">מי נבדק</div><div class="v"><span class="fill">[נבדקים, מספר, מדינה]</span></div>
-    <div class="k">מה נמצא</div><div class="v"><span class="fill">[הממצא המרכזי]</span></div>
-    <div class="k">הקשר לעבודה</div><div class="v"><span class="fill">[באיזו טענה הוא תומך]</span></div>
+    <div class="k">מה נבדק</div><div class="v"><span class="fill">[נושא]</span></div>
+    <div class="k">מי נבדק</div><div class="v"><span class="fill">[מספר, מדינה]</span></div>
+    <div class="k">מה נמצא</div><div class="v"><span class="fill">[ממצא]</span></div>
+    <div class="k">הקשר לעבודה</div><div class="v"><span class="fill">[טענה]</span></div>
   </div>
   <span class="num">5</span>
 </section>
@@ -135,10 +134,10 @@ li{margin:0 0 .45em}
   <p class="kicker">מקור 3 מתוך 4</p>
   <h2><span class="fill">[שם המקור ושנה]</span><span class="side s">מורים / תלמידים</span></h2>
   <div class="src-grid">
-    <div class="k">מה נבדק</div><div class="v"><span class="fill">[נושא המחקר]</span></div>
-    <div class="k">מי נבדק</div><div class="v"><span class="fill">[נבדקים, מספר, מדינה]</span></div>
-    <div class="k">מה נמצא</div><div class="v"><span class="fill">[הממצא המרכזי]</span></div>
-    <div class="k">הקשר לעבודה</div><div class="v"><span class="fill">[באיזו טענה הוא תומך]</span></div>
+    <div class="k">מה נבדק</div><div class="v"><span class="fill">[נושא]</span></div>
+    <div class="k">מי נבדק</div><div class="v"><span class="fill">[מספר, מדינה]</span></div>
+    <div class="k">מה נמצא</div><div class="v"><span class="fill">[ממצא]</span></div>
+    <div class="k">הקשר לעבודה</div><div class="v"><span class="fill">[טענה]</span></div>
   </div>
   <span class="num">6</span>
 </section>
@@ -147,10 +146,10 @@ li{margin:0 0 .45em}
   <p class="kicker">מקור 4 מתוך 4</p>
   <h2><span class="fill">[שם המקור ושנה]</span><span class="side s">מורים / תלמידים</span></h2>
   <div class="src-grid">
-    <div class="k">מה נבדק</div><div class="v"><span class="fill">[נושא המחקר]</span></div>
-    <div class="k">מי נבדק</div><div class="v"><span class="fill">[נבדקים, מספר, מדינה]</span></div>
-    <div class="k">מה נמצא</div><div class="v"><span class="fill">[הממצא המרכזי]</span></div>
-    <div class="k">הקשר לעבודה</div><div class="v"><span class="fill">[באיזו טענה הוא תומך]</span></div>
+    <div class="k">מה נבדק</div><div class="v"><span class="fill">[נושא]</span></div>
+    <div class="k">מי נבדק</div><div class="v"><span class="fill">[מספר, מדינה]</span></div>
+    <div class="k">מה נמצא</div><div class="v"><span class="fill">[ממצא]</span></div>
+    <div class="k">הקשר לעבודה</div><div class="v"><span class="fill">[טענה]</span></div>
   </div>
   <span class="num">7</span>
 </section>
@@ -159,14 +158,15 @@ li{margin:0 0 .45em}
 <section class="slide">
   <p class="kicker">מסקנות</p>
   <h2>מה הובן מההשוואה</h2>
-  <div class="cols3" style="margin-bottom:.9em">
-    <div class="card b"><h3>הסכמה על האידיאל</h3><p>שני הצדדים מתארים מורה טוב כמי שמוביל וגם קרוב.</p></div>
-    <div class="card b"><h3>פער במורה בפועל</h3><p>מורים רואים את עצמם באופן חיובי יותר משהתלמידים רואים אותם.</p></div>
-    <div class="card b"><h3>פער בהסבר לבעיות</h3><p>מורים מצביעים על הבית, ותלמידים על ההוגנות של המורה.</p></div>
+  <div class="cols3" style="margin-bottom:1em">
+    <div class="card b"><h3>האידיאל</h3><p>הסכמה</p></div>
+    <div class="card b"><h3>המורה בפועל</h3><p>פער</p></div>
+    <div class="card b"><h3>הסיבה לבעיות</h3><p>פער: הבית מול ההוגנות</p></div>
   </div>
-  <ul>
-    <li><strong>להערכתנו:</strong> המורים מדברים מתוך תוכנית שבנו מניסיון מצטבר, והתלמידים מתוך המעשים בפועל. לשני הצדדים יש אותו שורש: האירועים בכיתה.</li>
-    <li>המורה רואה בפעולה שלו אמצעי לקיים <strong>מסגרת</strong>. התלמיד שופט אותה לפי סוג הכלל ולפי <strong>הוגנות</strong>. הקשר ביניהם הוא <strong>הלגיטימיות</strong>.</li>
+  <ul class="big">
+    <li>מורים: תוכנית מניסיון</li>
+    <li>תלמידים: מעשים בפועל</li>
+    <li>מסגרת ← הוגנות ← לגיטימיות</li>
   </ul>
   <span class="num">8</span>
 </section>
@@ -176,21 +176,18 @@ li{margin:0 0 .45em}
   <p class="kicker">מסקנות</p>
   <h2>הנקודה העיוורת של המורה</h2>
   <div class="cols">
-    <div>
-      <ul>
-        <li>התלמידים מכירים בצורך במסגרת, אבל העמדה שלהם מעורבת דווקא לגבי כללים שתלויים בהקשר של בית הספר.</li>
-        <li>לדעתנו, את הכללים האלה ואת הסיבות להם צריך <strong>להסביר ולהקנות</strong>, ואסור להניח שהתלמידים מגיעים איתם מוכנים.</li>
-        <li>מה שהמורה מצפה שיגיע מהבית הוא מה שצריך להקנות בבית הספר.</li>
-      </ul>
-    </div>
+    <ul class="big">
+      <li>את המסגרת צריך ללמד</li>
+      <li>לא להניח שהיא מגיעה מהבית</li>
+    </ul>
     <div class="card">
-      <h3>רעיונות שנראים למורה ברורים</h3>
+      <h3>מה שנראה למורה מובן מאליו</h3>
       <ul>
-        <li>מהו שיעור, ומהו בית ספר</li>
-        <li>איך בנויה שנת הלימודים</li>
+        <li>מהו שיעור</li>
+        <li>מהו בית ספר</li>
         <li>איך נבנה הציון</li>
-        <li>לומדים בקבוצה</li>
-        <li>זמן השיעור הוא משאב מתכלה</li>
+        <li>למידה בקבוצה</li>
+        <li>זמן השיעור מתכלה</li>
       </ul>
     </div>
   </div>
@@ -201,24 +198,28 @@ li{margin:0 0 .45em}
 <section class="slide">
   <p class="kicker">משמעויות</p>
   <h2>מה אפשר לעשות עם זה</h2>
-  <div class="cols">
+  <div class="cols3">
     <div class="card">
-      <h3>בבית הספר: לעבוד על נורמות</h3>
+      <h3>בבית הספר: נורמות</h3>
       <ul>
-        <li>נורמות מתייחסות לאוסף של פעולות, ולא לחוקים כלליים. זו רמה פשוטה יותר.</li>
-        <li>קל לשנות ולהסביר אותן, כי הן נבדקות כל הזמן מול מעשים בפועל.</li>
-        <li>נורמות הן מושג שקל לחבר להוגנות, ולכן הן נותנות למסגרת לגיטימיות.</li>
-        <li>מסכמים אותן עם התלמידים, וכוללים בהן גם התחייבויות של המורה.</li>
+        <li>פעולות, לא חוקים כלליים</li>
+        <li>קל להסביר ולשנות</li>
+        <li>מתחברות להוגנות</li>
+        <li>נקבעות יחד עם התלמידים</li>
       </ul>
     </div>
     <div class="card">
-      <h3>במחקר המשך</h3>
+      <h3>מחקר המשך</h3>
       <ul>
-        <li>לשאול מורים ותלמידים על <strong>אותם אירועים</strong> בכיתה, ולא על ציפיות כלליות.</li>
-        <li>לבדוק כמה זמן מוקדש בהכשרת מורים למשמעת לעומת בניית שיעור טוב.</li>
+        <li>לשאול את שני הצדדים על אותם אירועים</li>
+        <li>משמעת מול בניית שיעור בהכשרת מורים</li>
       </ul>
-      <h3 style="margin-top:.8em">לנו כמורים חדשים</h3>
-      <p>לתרגם את התוכנית שלנו חזרה למעשים שהתלמיד יכול לשפוט.</p>
+    </div>
+    <div class="card">
+      <h3>לנו כמורים</h3>
+      <ul>
+        <li>לתרגם את התוכנית למעשים</li>
+      </ul>
     </div>
   </div>
   <span class="num">10</span>
@@ -228,11 +229,11 @@ li{margin:0 0 .45em}
 <section class="slide">
   <p class="kicker">סיכום</p>
   <h2>מסרים עוברים כשהציפיות נפגשות</h2>
-  <ul style="font-size:1.08em">
-    <li>יצאנו מהשאלה איך תלמידים מחליטים אם לקבל את המסר של המורה.</li>
-    <li>מורים ותלמידים מסכימים על המורה האידיאלי, אבל נבדלים בהערכה של המורה בפועל ובהסבר לבעיות.</li>
-    <li>לדעתנו, המכנה המשותף לבניית מסרים אפקטיביים הוא האידיאל המשותף ומבחן הלגיטימיות: הוגנות וסוג הכלל.</li>
-    <li>את המסגרת של בית הספר צריך להסביר ולהקנות, ונורמות משותפות הן דרך לעשות זאת.</li>
+  <ul class="big">
+    <li>הסכמה על האידיאל, פער במעשים</li>
+    <li>התלמידים שופטים לפי הוגנות</li>
+    <li>את המסגרת צריך ללמד</li>
+    <li>נורמות משותפות כדרך פעולה</li>
   </ul>
   <p class="muted" style="margin-top:auto">תודה</p>
   <span class="num">11</span>
