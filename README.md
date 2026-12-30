@@ -29,7 +29,7 @@
 | [`final-paper.html`](https://oferactive.github.io/education_issues/final-paper.html) | **העבודה להגשה**, לפי הנחיות הקורס (גרסה 2, מקוצרת, בלי טבלה, עם סימוכים ממחקרים ישראליים ומשל המודיעין העסקי במניעים) |
 | [`final-paper-v1.html`](https://oferactive.github.io/education_issues/final-paper-v1.html) | העבודה להגשה, גרסה 1 (ארכיון): הנוסח המלא עם טבלה 1 |
 | [`paper-ideas-flow.html`](https://oferactive.github.io/education_issues/paper-ideas-flow.html) | תרשים זרימה: מהבעיה, דרך המקורות וההשוואה, אל המסקנות וההצעות |
-| [`presentation.html`](https://oferactive.github.io/education_issues/presentation.html) | מצגת העבודה: 11 שקפים, עם ארבעה שקפים פתוחים למקורות |
+| [`presentation.html`](https://oferactive.github.io/education_issues/presentation.html) | מצגת העבודה: 12 שקפים, עם ארבעה שקפים פתוחים למקורות |
 | [`sources-guide.html`](https://oferactive.github.io/education_issues/sources-guide.html) | מדריך: מה כל מקור אומר, באיזה צד הוא עוסק (מורים/תלמידים), ובאיזו טענה בעבודה הוא תומך |
 | [`paper-sources-map.html`](https://oferactive.github.io/education_issues/paper-sources-map.html) | תרשים: הרעיונות בעבודה לפי סעיף, והמקורות שתורמים לכל רעיון |
 | [`conversation-log.html`](https://oferactive.github.io/education_issues/conversation-log.html) | יומן הפעולות עם AI, מהחדש לישן: לכל כניסה מועד, מה התבקש, הרעיון ומה קרה |
